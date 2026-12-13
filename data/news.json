@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-12T11:14:48+00:00",
+  "updated": "2026-12-13T11:29:46+00:00",
   "_help": "'categories' is refreshed automatically every day by the GitHub Action. Put your own hand-picked stories in 'editors_picks' (title, url, source, blurb) – those are never overwritten.",
   "editors_picks": [],
   "categories": {
     "Real Estate": [
+      {
+        "title": "14 Delle Ave Unit 3C, Boston, MA 02120",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejk5SU54bG5NRVJMb25VYnhib2RMbnZYTE5odXlaQnJaN3hiRWYwNU5rR1loQTU4NldqUUItU0RENHRwRlV2WmRtaE43UGhWdGVhYUJZa3l5UjN6UTc4a05LdV9relhEb0pxRFlYTlFzN0xjSUpPMDNaZXFpcURxOWVvRFFIekUyUVplXw?oc=5",
+        "source": "Realtor.com",
+        "published": "2026-12-12T17:19:28+00:00"
+      },
       {
         "title": "Corporate landlords squeeze Massachusetts tenants with rent hikes and eviction threats, report says",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkdWZF9yVm9ld2VBRVZfRF9CdmFaN25WcGN0aWNISlpETExkX19CTjBJUW5CSVprR2NiUHFCSXFDdzRQTVEyMzliVWlJelhtaDhETE5Ja3IyZUFXWUdjS2ZWY1dtV19yMXF5NzM2TXZoalM3bGN5SVhYQ05HOVI0c0ZsbGptZ3phamRZajFZaXZ3YnMtdkRqVWlEUUlVQ2dSQnhhSks2MA?oc=5",
@@ -33,92 +39,174 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEl2Q2wwaEI3NDZaN1ZaZmZBbTBiOWl5eHdESk53bm5YMVpFY3QwX1AyWkRJelU2NF9EZE00WFgtYnprTWd6UUhFRjFqaDFyMmRSSlc2QnVIdmdwLVJtS3RURVE0cVhBVVowRDBZSHZPQjNkSTZvZGQ5UUZUU2VBckxwMkJjQnAzNTN2RElCV2podTFlcHREV2hhQU9HOFNuSVRzakZYQlo1NG5YbEFrRlNrQk1xRVJBR3VVVzdn?oc=5",
         "source": "Bisnow",
         "published": "2026-12-11T18:40:51+00:00"
-      },
-      {
-        "title": "Heavy Rain in the East and Accumulating Midwest Snow Threaten Homeowners With Costly Storm Damage",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdURyVTlBOTMzSFg0TTNTdWhXaFRQUlJ6dURMakR1QlJsMWMwdlNDUkQ0TjVoV0U2ZURrX0lDcVZOQTA2VTk2ci1WdkI1dnBLS0dCa2NNNU9pb01QQ0hCSm4wNnJaUzdNalU2eFp4MXRkNWdEeFlsemlmQW1OQk9uc1NkTFRDa0U?oc=5",
-        "source": "Realtor.com",
-        "published": "2026-12-11T16:52:51+00:00"
       }
     ],
     "Boston": [
       {
-        "title": "When Under the Clock gave an old Erie meeting place a new purpose",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0JZLUhxRTZwcDRzaUJtbWJNRVdtd0d0dFozUWxnRGFWSTRRV2k2Zmo2R1otdTBrUEdwZllJMnlwZXpGNkpFcFM4Nmt6UTBEV3I2R0YtLVBXdC1wem5yVzhsN2VpWjNlVkp1NXZPUm1lbGVEem1JWVRuNUNlOXppWHRSeDVBYU9WZU5kNzBCRnZlTFBFZ0dtU3QxaFpuWVFlX0VTRHRZT0dYajRDOC1BRzZVbGJyNHRWclZVaFBOSDJGZw?oc=5",
-        "source": "Erie Times-News",
-        "published": "2026-12-12T10:15:00+00:00"
+        "title": "Carolina takes on Boston after overtime win",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjB5TG52M1FKSFZpQkYzMTJGYWVOSWlzLXhocjJKcVlIZUg3QkJOcUE1U1VvNEJzc05jX2ViUjVfR0NwZmlCR0ZFSF9hOWFNSEpMMGJ5SVY3enFTUG5KbDZ3MDN4S2RQVTZJWEV5Rmk3Ui1BWWdoNXl0bmZtaWg5bFpNQUdKaWhPOThkbmJ3RHnSAZYBQVVfeXFMT0pCSmRaMzVhUDhfRzlYRTFMTFJzNlpaNnpIQXJya0NuVW1oNW1CZnE4WEE5QU1GM0wtcjlsbDdaUzVGMXZGMlhEaEt3YTdfOWlzQjdWZEJqQVBwQThOZWhpNDZLbEFYODdVVXhnd0JWd2ZGSE51TkNnVU41VURCMnd1eHBmM0p5cFhfQ0JkMkEzU2JCOExB?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "published": "2026-12-13T11:10:24+00:00"
       },
       {
-        "title": "Greg Dickerson, Alice Cook, and Bob Holmes remembered as the fixtures they were in Boston sports media",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXBWSWFOWU90TU5qdGFaYXBMUFQ4eWYycDlvS2dPTVZyWmtLSVpNS1JiVzQ5MEU3eTJjVHRXbkdKYXQ0ZFNRXzZjQm50WkRjcE1BSDBCRWxSNFo3elpITzVHTW1qN05nd1o5dFdXWHlfcy1mTUVzVHpJTzVZMnVCbWxfZUZ3LXlmQmFHNUNhUVQyYVkyMXN4UFh6NVI?oc=5",
+        "title": "YouTube Gold: Dominique vs. Bird",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFhMY09SRkcxeUZuOHpfRl9IWmdmSWdWWWIza1JaSzJwaHJpaTZWdjROZEp2THBDUjRLRXByb1hxOEJBa3h6Q29qMENtcW8tU29EcGtxdl9GT0F3SExyQWZUU3pSWDJSZDJiOHVLSGdlX0Zxb0RJNk80WWNzY1pxeWxOUDFvMWw5T1FJ?oc=5",
+        "source": "Yahoo Sports",
+        "published": "2026-12-13T11:01:00+00:00"
+      },
+      {
+        "title": "Sean Stellato, Tommy DeVito's agent is the star of Gillette Stadium",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSjA3Vkl4MnNsdlZGa3dLT043R0F0UUdkckRWUkJPZnZCM2lFeUYxN1FEWlBnSFVzM0RNdVRaZThVUkFBZVJNMV8zVl9CaUFMN1F1RnhHVkZQUy00d05iNHd0VkE4OUJLTVFER3ZxOGJMOU5VQWo0UTYyUUFrNVVSeldhT3YtZ1labGtUTUx2b0NCZkpOZURnWlFFdUVQcEttUzdDVTh3RmdIdV9lQ0R2YU1adnFxTGFJbF9XdUJ4SkxBQV9yUnBIOTZOU3dMTThSUGc?oc=5",
         "source": "The Boston Globe",
-        "published": "2026-12-12T10:02:17+00:00"
+        "published": "2026-12-13T11:00:01+00:00"
       },
       {
-        "title": "Why was the Ben Franklin impersonator arrested in Boston? Two old warrants; he pleaded not guilty",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGFhUktJSjdaWnBrMDlQbXFYeUQxLVAwRzQtTi1pZlZJWlNIV0hja3hDRklraHpJdFRnTjFhQmJXTmpjSmpzbnIxLTJYcXRsZ1ljX0NObGJJVEZlUU96RXRSdjlLdEs1Q0E5eUZ2c0tmRURFekdSc0xyV0tNNkU5VTY1SE5kOUozMUNzYW01UVN1SW1ReWZ1N3VFbi1VRl9rMWY2TTVObEFMYVh2NUVwV0Z4UlM5dFdxQlloR3lB?oc=5",
-        "source": "Nacionale",
-        "published": "2026-12-12T09:47:18+00:00"
+        "title": "Devils' Marc McLaughlin, Ben Steeves make homecoming in Boston one to remember",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNExjVU9qUVJyU0dpY1l2eVdETGoyVURpdFo4WTN3OXFpenM3cnBrOUlLNnpIUXBjWFU1RGJCOXRhLXczZUdyU0Jtb0dfNmhKbUtJcjJUTUJCbUNMUlFPbFdVWkxLaEg1T0YtVHVlVFdzY28tYVpJaTJRTVJHTTc1RXF6c2NGRlFuNFRudGVha0liTUlXR0h0WmlyVHpFd3E3Uk84eFIwdjJRSVJKT1FQU2Zpd1dVaGRGck5sZktwVzBvMWtNanE0?oc=5",
+        "source": "DAZN",
+        "published": "2026-12-13T11:00:00+00:00"
       },
       {
-        "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1Noc0liTGwzREQ2RDVKaDBfUVpiMmdXUnB0MzByYlctX25UOFM5QXNJUjFWOW1ETFF1OHFoazA3VVEzaWRHVjhxYWpIQlgya25HWkdrS0M2djJUUHM2cDUwSl90S0ZNTkhnRFRvTUVIUnV3RGZLaW54bFBSQ1BobXkwXzF2Nm8zbUVpbHFTMNIBowFBVV95cUxPU05ucXhGTXlpXzM4N0huQjI2YjZwaTNBWWJURVI4VkhNYjBXWFpsZm5KS0F0YzQ5a3ROR1dsU1BkdHJzMFVTUXA4NzZYMWptajZaWWFGeDVVN1JJUkVMU19EemVqZFJQMUhjSnYyQ1BWQ3JHZjV1MkdtRnlldDBmc1cwcDdmYVY5OHNfRUgwZ1EtUzdJOVF1UU9tQWxqYlktQng0?oc=5",
+        "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzg5SjhjeWNoUEdYNl9CS0ZBWHBOR3Z3TWJQbWFfVTJtUk9qN245bEFMSjVCQUt3YjhYTWNLV2w4c1hESlFSMVczN3k5dGYySVJLc0VMb1hJanlISHl1V2RjQzJvN3Z3WUZuOU9TNG9nWkNEYWRWRFJKaUszWGl3RGNOUEJwcDlmMU1NRVFB0gGiAUFVX3lxTFA0SFFMRlVmVHNRV0JYOXZfM0VoamJXNF91YkJUdmN2ZTJRTms2MUlMV1gtWkRybGM3NnNUVTlscjZidlNoaG15a1F2MFoyVVc3N0VlVGE0eWRtNFJrTWpZRUZoVzFnQjJwUjlkZjhzZnllQjh2T2FnMHRJMktNTXNHUEJSdURlbE5aT045RmhMZ2gzcDRuUE1yd0RMQUswd3B2UQ?oc=5",
         "source": "Boston 25 News",
-        "published": "2026-12-12T09:16:21+00:00"
+        "published": "2026-12-13T10:33:56+00:00"
       },
       {
-        "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDhER1Zoa2d5V0ltOWlFMFYyVWllNnhjSm1aVlVxZGxOTFhtWmhwRjJmbkMxT1FQTS1wenE2RUFuekJfYU83dFlIaXBIMlY1eWxLc1RhaDItd0hBTW5YYm5wV3hFbnJRRU5GOGV0dlBEYXBMbi13SkVjeWFmcmlHc1c0S1IwTGdVSXlScVQzalpDZ9IBpgFBVV95cUxOSVVTSGJJeDVEWlNQUk5ZYmZZaDhYUUg0XzVWQ2p0YnVQUVJYTEs0LW1aWDBadzAxTFVReWFiWjFXV0FiaEJ2U0kyeE9yMzR3UWFzTUtNYS1tc0ZzWWhzcUJJbEJkOW1tTV82YlNwczJwbmhMdHdkZWlQeFRpeEtsTlZFZG9hclRWS0xYaXBDdjNFb25EVzdMblp3VGdHNDk4YzJFWFdR?oc=5",
-        "source": "Boston 25 News",
-        "published": "2026-12-12T07:20:27+00:00"
-      },
-      {
-        "title": "Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?'",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnp6TldmOVVxVEhQWHBxeWpqNHYxZE12ODhfM2ZRc3l2YjZWSU9WTk43b21CVVZXUU1kZDVOby1XQk5Jd0JXdC1DbWZza2hoR2I0SVR6NlRTQm83Q1Q5VVFNaVhYdl9KZjhPdnBCSFhVcDJINE1uanhHVGpESFVwSGtZV3NELWZyTkt2OHY3aURQeEM4eno0WmJYMWtGUVVfU2dJR2xKb0d2bkRDcnRoc1ZXQ3pjYXRqOUZsckxIUGdwOTQ0aDdFTWJ6SkpDZ9IB0wFBVV95cUxQRW52U2FBbGNDd29hTERzZDdWcXdFc29KWTl4Y0Q2blBuOVROZlBYc0VYV2ppR19kdUh0RGZ3SFV6dWphUFBtVXdTQVc1aS15N1hLYXFyWERZTlA5Ny1pb3pwT0Q4djI2cm0zQjVVenNFaDlMQ05GWjFJRmJ5X2xPaU51cHg0b21ZZVFkcl9TNTJMNHdCUUN5UjFranVZRk5pd0VPRFlPSE9pZmZMcnltN2d6YmhBMTU1NHRFT2ZWQm9CRUJfWlF1dC1LMElsT1BjcVUw?oc=5",
-        "source": "Fox News",
-        "published": "2026-12-12T06:38:46+00:00"
+        "title": "Boston Fleet goaltender Aerin Frankel remains tough to solve",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1RNdmpTT1h0WlpIVEtpaFA4dUY4NlBrcHpmekZSbHhNLTJINU54S3ZvYlBkNnJpQ3VZZkxWNVNfWWVQbmlNNjRSQXU5aWFua3NRZ2ltR2w5LU9maF9Kd2FfRVBtUTNSemRrdWdSbDRhdk01RFExVkFDV2l1Q3c2OXdYWWxjOF91QTF2c2pIdmZqeWJuVXpnXzIxOU5DOFVR?oc=5",
+        "source": "NanaimoNewsNOW",
+        "published": "2026-12-13T10:21:23+00:00"
       }
     ],
     "Around Town": [
+      {
+        "title": "Winthrop vs. Wyoming (15 Dec, 2026) Pregame",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVHB6a0k3VjlTYS1qRHY3X2UtY3JIa0VYYm9kVU0zZ3ZOSjFDNW8xWXV5d0RzU09GenZaTjB6WFZNZmtPdU4xaVp3d3RsU3JaakN1M3k0ckNGaUotdFE0T0hCdW5GQ09RSVdldDRRNGhCVTdpTlFn?oc=5",
+        "source": "ESPN Philippines",
+        "published": "2026-12-13T09:51:02+00:00"
+      },
+      {
+        "title": "Winthrop Eagles vs Utah State Aggies Picks, Prop Bets For December 12, 2026 - NCAAB Predictions",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYUdWbG51YnpmLWFhbFNMRHZWNmpmYW9JMnFpMl9lX2l4Q1hpOVI4V0JKYlhNVE9mSldvR2x5S3dlN2xmLXFYd3hjOG1pdEVTUW1uYlR5OEtnZzBTX2xuVlpmN1BDZDVTZ21aZTFjemc3YUw2?oc=5",
+        "source": "Covers.com",
+        "published": "2026-12-13T06:47:13+00:00"
+      },
+      {
+        "title": "Winthrop Utah St Basketball",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1UWkJSMUl1ckhpWjJ0bk9jUkQ4Qk04Rzc5OEpmeFJVX3kxRmNUYlc4TGdzRzJET2RwcGtjLVZwY0R4bm02WE9KVHVCS3I2N3pBRkdYUDB6SUN5dC1iX2ZQVmp3S2NaS2dIa081VU1YV1MtWEMxMWw1Vk9lekN4VVRkcnhsMkdwWnUxdDNtaWZFb2JPdE5CYU1LNHFJMGJtQTdqYVZJQnBHSG1WOGc?oc=5",
+        "source": "WV News",
+        "published": "2026-12-13T05:18:53+00:00"
+      },
+      {
+        "title": "A New Historical Marker Tells Cambridge's Story Before The Arrival Of English Colonists",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLWFJMDVRYlB0b2hHVmZQMDNVQ0VNVzJPQ19NNktlZ19MNmZydnlMbXZQdktwaWU0R0hJTUVNTkRGTE40Sk9qZEpNSm9qaFEzYS1HcWwtQV9SWmNRNGxxbndLbVJHa2pUbTg3bXRMTVIwYk1hdTdybGNxcXBCQ3UwOXg4bXRLVW9wbkR4Q2RSUVpGWVgzc3V3MV91RGtqd2ZJYVZhVTJHZWVyQVMwVjRPUU94aVROdHJ4WkpTT1FJNmV5R0ZBLXNsTmd5RVdyT1VYU0JIOWp3RlBnYkZVbUlXQkhVaDVpTEUyRDFJVQ?oc=5",
+        "source": "NewsBreak: Local News & Alerts",
+        "published": "2026-12-12T20:12:09+00:00"
+      },
+      {
+        "title": "Salem boys basketball 'rings' in new season by crushing Winthrop",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXlPSlZLMDBMR2Z2eFdoS0h2MkRaek5QczBkNUFPNldIWENmRmtFdnVuRloxVmw1MzJ0YTB1NWRfZFJVTXJMUDdERFJ2dndKOUFrLVBLcDZVVkFYQUgzYU82NFBtZ2lHaEp5eVVHQmhKV3ZrS0pVTG9LWjJGc0FOS2Zoakl2bHJfMVdVT3ZNS2FhM2pKR3M3RWt2eUE2ejR0d2MtUXRuZERKa1dKVVJFWWFLeEswSjdfQkxjWUZxYkdBdmd0S0JDWktBQnBDeGc4UmtrTGw4NTd0QkM2eVE?oc=5",
+        "source": "Salem News",
+        "published": "2026-12-12T05:05:00+00:00"
+      },
       {
         "title": "Medford Girls Varsity Ice Hockey @ Winthrop",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX25pRmcyclFBMkxNWmdJeGk3ckxDTTRvRjhfejJxd0t3UzFkN2RpUHdacWNkb0RtMzJGaVd4bDh6bWxJSGw0MW5Yd2dGYnhDR21vQ3pZMGExTE1XTk5fR0o1T1Zfdzc0VVlpNmw3SzJVeHQ4WTNCUFZHa2E0Ynd6M1ZVWVdfeTNsTkRXMWx1QnlFTHdkNTlaTTR2bklrRmVZeEN2V0d2UzY5ekVLakpBa2RPM0EzVmc5Yk9RNg?oc=5",
         "source": "MaxPreps",
         "published": "2026-12-12T04:31:16+00:00"
-      },
-      {
-        "title": "3 Stars: These Mass. boys basketball players stood out on Friday",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHF2NE51YzJuRk5qWDhsOFdUVk8tb3g3eWxZaWo4bjVhczRUWW40ckFOS0tQVFVWZm5nRU9SQS12RWx6cTZSQm9uSktwNnltajljY1FZaVExUnFrSXhad2QyUXVLRVZyYUlrWjFqU3ljbmJ6MEdYeEVkNjg1QlJwblg1cGhjbEw2TE1mRUJkWm50LTh0Ym51X3czNkIyUVdjUk9BQkNrYWZ4Znl4ekYwUGh6QkxsZE9y?oc=5",
-        "source": "MassLive",
-        "published": "2026-12-12T04:17:00+00:00"
-      },
-      {
-        "title": "Mildred Alice LeBaron Obituary (2026) - East Boston, MA - Ruggiero Family Memorial Home - East Boston",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEtYdVBmTXFQVEIycmU5SUhtSndoLTBGRk90UlhfbDIyQ1p0YkhUN2dGbkw1bEQ3aC12Nm9pU3gzSUNsenVhclJkTWt1LVNYWnFQUFRJLXh3LVk2Y280RXdUelFEejZWTFdScHRiVVJJRkUwWmtwb1VSd25QZ3pWOU9Rd3A?oc=5",
-        "source": "Legacy | Obituary",
-        "published": "2026-12-12T01:56:39+00:00"
-      },
-      {
-        "title": "Winthrop Looks For Solutions To Prevent Future Flooding Along Parkway",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdHVMc2NnSktmOTlmNWQ1R1JXX3hDSDlTajRfNmVmYmNESU1IYkJJLWVCQk9MSXNabXJUR1BXZ2JPenlscTlfTHpNOFlVZ1RPS0xGZXFHS1ZibW05TVh3VV9lVWhFaUtRczBqWFJIUFo4Z2ViS041Vkx4Wld2UWVlVGdvR3VRLW5wVlI4bFZreGNubF9iX2k4WmRxMElqX2RMMkJnZWI4T2EyenJ5Y1VEeWc2anlNZ3NXVV9CWGpnYTNZSWpLQzRPNmt6R1JZemdYRmRHRg?oc=5",
-        "source": "NewsBreak: Local News & Alerts",
-        "published": "2026-12-11T19:43:27+00:00"
-      },
-      {
-        "title": "The T Gets Ferry Ambitious With New Water Transportation Study",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDFGeGVqU2dmU3VOQlduUWJyR0t4SS1YUUI3amotcWdUSUNkYlhqeGx2UEg0ejdEdi1oNmlCZ2VXRW5ZbVNBdElTUW9EREQtSUFXWUk1ckFCQ1g2aWJxc1hWOTlucWlOMzdETlBVZFI3bUNGSWtkYlRrQ21pQVZWcnpDYzNrSjc1cHZJSnhMZjkwdGUwcFg4cWc0dEY1WTZmUXdqUw?oc=5",
-        "source": "Streetsblog Massachusetts",
-        "published": "2026-12-11T17:48:00+00:00"
-      },
-      {
-        "title": "Most Massachusetts Clam Shacks Close For Winter, But These 7 Keep Frying All Year",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcURUSFZrNWwtNFU3ZGRic1lPeWp0RXRhWV8tbXpEUE5lOEdudzVHSkdBSjFnam5oMGRGME5Pc2xVbHZJZWliT01yTUNiZTYzTTgxZEVmSWhIc2s4b3pBSzRaZlBkVTdsaXNRUGxySEVWSGFoNUZRd3NMZzNBaDc3bHJoTkFZRVp0OXdkSmdhT0pUU2pBOGR2UnEtY2JpVktVS3hNb3hnRFBaSWk5?oc=5",
-        "source": "Fast Food Club",
-        "published": "2026-12-11T17:04:00+00:00"
       }
     ]
   },
   "pool": [
+    {
+      "title": "Carolina takes on Boston after overtime win",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjB5TG52M1FKSFZpQkYzMTJGYWVOSWlzLXhocjJKcVlIZUg3QkJOcUE1U1VvNEJzc05jX2ViUjVfR0NwZmlCR0ZFSF9hOWFNSEpMMGJ5SVY3enFTUG5KbDZ3MDN4S2RQVTZJWEV5Rmk3Ui1BWWdoNXl0bmZtaWg5bFpNQUdKaWhPOThkbmJ3RHnSAZYBQVVfeXFMT0pCSmRaMzVhUDhfRzlYRTFMTFJzNlpaNnpIQXJya0NuVW1oNW1CZnE4WEE5QU1GM0wtcjlsbDdaUzVGMXZGMlhEaEt3YTdfOWlzQjdWZEJqQVBwQThOZWhpNDZLbEFYODdVVXhnd0JWd2ZGSE51TkNnVU41VURCMnd1eHBmM0p5cFhfQ0JkMkEzU2JCOExB?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-13T11:10:24+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "YouTube Gold: Dominique vs. Bird",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFhMY09SRkcxeUZuOHpfRl9IWmdmSWdWWWIza1JaSzJwaHJpaTZWdjROZEp2THBDUjRLRXByb1hxOEJBa3h6Q29qMENtcW8tU29EcGtxdl9GT0F3SExyQWZUU3pSWDJSZDJiOHVLSGdlX0Zxb0RJNk80WWNzY1pxeWxOUDFvMWw5T1FJ?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-13T11:01:00+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Sean Stellato, Tommy DeVito's agent is the star of Gillette Stadium",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSjA3Vkl4MnNsdlZGa3dLT043R0F0UUdkckRWUkJPZnZCM2lFeUYxN1FEWlBnSFVzM0RNdVRaZThVUkFBZVJNMV8zVl9CaUFMN1F1RnhHVkZQUy00d05iNHd0VkE4OUJLTVFER3ZxOGJMOU5VQWo0UTYyUUFrNVVSeldhT3YtZ1labGtUTUx2b0NCZkpOZURnWlFFdUVQcEttUzdDVTh3RmdIdV9lQ0R2YU1adnFxTGFJbF9XdUJ4SkxBQV9yUnBIOTZOU3dMTThSUGc?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-13T11:00:01+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Devils' Marc McLaughlin, Ben Steeves make homecoming in Boston one to remember",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNExjVU9qUVJyU0dpY1l2eVdETGoyVURpdFo4WTN3OXFpenM3cnBrOUlLNnpIUXBjWFU1RGJCOXRhLXczZUdyU0Jtb0dfNmhKbUtJcjJUTUJCbUNMUlFPbFdVWkxLaEg1T0YtVHVlVFdzY28tYVpJaTJRTVJHTTc1RXF6c2NGRlFuNFRudGVha0liTUlXR0h0WmlyVHpFd3E3Uk84eFIwdjJRSVJKT1FQU2Zpd1dVaGRGck5sZktwVzBvMWtNanE0?oc=5",
+      "source": "DAZN",
+      "published": "2026-12-13T11:00:00+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzg5SjhjeWNoUEdYNl9CS0ZBWHBOR3Z3TWJQbWFfVTJtUk9qN245bEFMSjVCQUt3YjhYTWNLV2w4c1hESlFSMVczN3k5dGYySVJLc0VMb1hJanlISHl1V2RjQzJvN3Z3WUZuOU9TNG9nWkNEYWRWRFJKaUszWGl3RGNOUEJwcDlmMU1NRVFB0gGiAUFVX3lxTFA0SFFMRlVmVHNRV0JYOXZfM0VoamJXNF91YkJUdmN2ZTJRTms2MUlMV1gtWkRybGM3NnNUVTlscjZidlNoaG15a1F2MFoyVVc3N0VlVGE0eWRtNFJrTWpZRUZoVzFnQjJwUjlkZjhzZnllQjh2T2FnMHRJMktNTXNHUEJSdURlbE5aT045RmhMZ2gzcDRuUE1yd0RMQUswd3B2UQ?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-13T10:33:56+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Boston Fleet goaltender Aerin Frankel remains tough to solve",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1RNdmpTT1h0WlpIVEtpaFA4dUY4NlBrcHpmekZSbHhNLTJINU54S3ZvYlBkNnJpQ3VZZkxWNVNfWWVQbmlNNjRSQXU5aWFua3NRZ2ltR2w5LU9maF9Kd2FfRVBtUTNSemRrdWdSbDRhdk01RFExVkFDV2l1Q3c2OXdYWWxjOF91QTF2c2pIdmZqeWJuVXpnXzIxOU5DOFVR?oc=5",
+      "source": "NanaimoNewsNOW",
+      "published": "2026-12-13T10:21:23+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Winthrop vs. Wyoming (15 Dec, 2026) Pregame",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kVHB6a0k3VjlTYS1qRHY3X2UtY3JIa0VYYm9kVU0zZ3ZOSjFDNW8xWXV5d0RzU09GenZaTjB6WFZNZmtPdU4xaVp3d3RsU3JaakN1M3k0ckNGaUotdFE0T0hCdW5GQ09RSVdldDRRNGhCVTdpTlFn?oc=5",
+      "source": "ESPN Philippines",
+      "published": "2026-12-13T09:51:02+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Winthrop Eagles vs Utah State Aggies Picks, Prop Bets For December 12, 2026 - NCAAB Predictions",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYUdWbG51YnpmLWFhbFNMRHZWNmpmYW9JMnFpMl9lX2l4Q1hpOVI4V0JKYlhNVE9mSldvR2x5S3dlN2xmLXFYd3hjOG1pdEVTUW1uYlR5OEtnZzBTX2xuVlpmN1BDZDVTZ21aZTFjemc3YUw2?oc=5",
+      "source": "Covers.com",
+      "published": "2026-12-13T06:47:13+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "Winthrop Utah St Basketball",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNU1UWkJSMUl1ckhpWjJ0bk9jUkQ4Qk04Rzc5OEpmeFJVX3kxRmNUYlc4TGdzRzJET2RwcGtjLVZwY0R4bm02WE9KVHVCS3I2N3pBRkdYUDB6SUN5dC1iX2ZQVmp3S2NaS2dIa081VU1YV1MtWEMxMWw1Vk9lekN4VVRkcnhsMkdwWnUxdDNtaWZFb2JPdE5CYU1LNHFJMGJtQTdqYVZJQnBHSG1WOGc?oc=5",
+      "source": "WV News",
+      "published": "2026-12-13T05:18:53+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "A New Historical Marker Tells Cambridge's Story Before The Arrival Of English Colonists",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLWFJMDVRYlB0b2hHVmZQMDNVQ0VNVzJPQ19NNktlZ19MNmZydnlMbXZQdktwaWU0R0hJTUVNTkRGTE40Sk9qZEpNSm9qaFEzYS1HcWwtQV9SWmNRNGxxbndLbVJHa2pUbTg3bXRMTVIwYk1hdTdybGNxcXBCQ3UwOXg4bXRLVW9wbkR4Q2RSUVpGWVgzc3V3MV91RGtqd2ZJYVZhVTJHZWVyQVMwVjRPUU94aVROdHJ4WkpTT1FJNmV5R0ZBLXNsTmd5RVdyT1VYU0JIOWp3RlBnYkZVbUlXQkhVaDVpTEUyRDFJVQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-12T20:12:09+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
+    {
+      "title": "14 Delle Ave Unit 3C, Boston, MA 02120",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejk5SU54bG5NRVJMb25VYnhib2RMbnZYTE5odXlaQnJaN3hiRWYwNU5rR1loQTU4NldqUUItU0RENHRwRlV2WmRtaE43UGhWdGVhYUJZa3l5UjN6UTc4a05LdV9relhEb0pxRFlYTlFzN0xjSUpPMDNaZXFpcURxOWVvRFFIekUyUVplXw?oc=5",
+      "source": "Realtor.com",
+      "published": "2026-12-12T17:19:28+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-13T11:29:46+00:00"
+    },
     {
       "title": "When Under the Clock gave an old Erie meeting place a new purpose",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0JZLUhxRTZwcDRzaUJtbWJNRVdtd0d0dFozUWxnRGFWSTRRV2k2Zmo2R1otdTBrUEdwZllJMnlwZXpGNkpFcFM4Nmt6UTBEV3I2R0YtLVBXdC1wem5yVzhsN2VpWjNlVkp1NXZPUm1lbGVEem1JWVRuNUNlOXppWHRSeDVBYU9WZU5kNzBCRnZlTFBFZ0dtU3QxaFpuWVFlX0VTRHRZT0dYajRDOC1BRzZVbGJyNHRWclZVaFBOSDJGZw?oc=5",
@@ -166,6 +254,14 @@
       "published": "2026-12-12T06:38:46+00:00",
       "category": "Boston",
       "first_seen": "2026-12-12T11:14:48+00:00"
+    },
+    {
+      "title": "Salem boys basketball 'rings' in new season by crushing Winthrop",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXlPSlZLMDBMR2Z2eFdoS0h2MkRaek5QczBkNUFPNldIWENmRmtFdnVuRloxVmw1MzJ0YTB1NWRfZFJVTXJMUDdERFJ2dndKOUFrLVBLcDZVVkFYQUgzYU82NFBtZ2lHaEp5eVVHQmhKV3ZrS0pVTG9LWjJGc0FOS2Zoakl2bHJfMVdVT3ZNS2FhM2pKR3M3RWt2eUE2ejR0d2MtUXRuZERKa1dKVVJFWWFLeEswSjdfQkxjWUZxYkdBdmd0S0JDWktBQnBDeGc4UmtrTGw4NTd0QkM2eVE?oc=5",
+      "source": "Salem News",
+      "published": "2026-12-12T05:05:00+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-13T11:29:46+00:00"
     },
     {
       "title": "Medford Girls Varsity Ice Hockey @ Winthrop",
@@ -1006,86 +1102,6 @@
       "published": "2026-12-05T10:15:19+00:00",
       "category": "Around Town",
       "first_seen": "2026-12-06T10:58:59+00:00"
-    },
-    {
-      "title": "Winthrop Boys JV Basketball @ Salem",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVEycW1JLXROSjI1X1dZMFNvSUNxNndiNTlYVy1aamljSzZDYXlJMEQ1S0NGQ0QzNE1CcHhIb2IxVDRNZkVzMVdRZXBGR0RHanRBanI4RC1lcWtEaXFHV3dCTHBhUzc0TFl1OWh3Q2xJRElMRWxUVGR6bVpzZ0JkQzh3eldTN29sQ1hxei1kbEZiVEhwS3hEMkdJaWptMlRxVVNBMDRta01ocENOb3ZkSURyMkdwUQ?oc=5",
-      "source": "MaxPreps",
-      "published": "2026-12-05T09:50:43+00:00",
-      "category": "Around Town",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "The Ultimate Prom and Bridal celebrates 57 years",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFVOeDJmc3RaTlhTOVZFZ1I3bUtyYkhTYmZWSTJtQ3pFam9ZS2RReU9oZXBaYi02YnVXZ2tkZUdNR2xyZS1FYlVTZUZxX2NDZlVweThLOVNJVGs4MzdsaWxLeXpWbUFqQ3IxM0ZwdFRNQkg3R1h3a0syY09HOU93d0V4VTFEX1V5Z3lCag?oc=5",
-      "source": "Lynn Journal",
-      "published": "2026-12-05T04:11:12+00:00",
-      "category": "Around Town",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Hartford Home Prices to Rise 10.8% in 2027",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQV9ENmdWZ0ZjX2h5em5rNnhwV29XTzM4WkhWZkN0QURMNTljOEdON3g0VVZ6dVdxN21uS2ZzNEpFcXhCckRGdUtGNE5yejZIMC1xcUVpLTBRcU9BTWtTWlB0el9mY3Bwb3BTLUFLcGtpZ2dla2I3QWNoMjNLbWlkZUpNWl9wcUtkRW1WMmFIczI5M2o0dlZYZzQxLV9jdw?oc=5",
-      "source": "Wisevoter",
-      "published": "2026-12-05T02:06:00+00:00",
-      "category": "Real Estate",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Boston Realty Advisors Rebrands as BR Advisors, Marks 25 Years in Commercial Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlJTWVFneVBkVTh6aXpvcXdmTHRmbHFCUS04R1Nrazkway1jWHUwLTBUR2VDSEhfZTNDSG1DQnIzekVNcUw4anZQajRPY3hlejhfeElXSFJPYjlEV2pnNC1zZ19odFBhNk5Qa2hSd3FoTC1sMDdpU0dGa3hIdVFOYkhVMzZtbVF0TW9zenR2ZFhWb3NqNDhtdEFMWHlEUE9WWW9KZmdvbWp3bW5oajNmRjVpb1ZUUzdva2ROWkVPaw?oc=5",
-      "source": "Boston Real Estate Times",
-      "published": "2026-12-04T22:38:24+00:00",
-      "category": "Real Estate",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Joint Venture Acquires 340,715-Square-Foot Office Campus in Cerritos, California",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUUNRMlNyU2NSQ2xZM1Y2RWlYTDczeE5kNElDekNudXliUUpOQklkdHozZmd2QVZFUmd4RVlQRW9QZkhZQVY1Y1I0aHd0Rmg2TGh6Q0VVMWUzR1Q3YS1oaGNCTmdoeXRJSkpacVU0dWtocjNveHBnUnlHS1NJNFpGWTJ6ckNxVE5DT212cWJWdUJDSWlkYXNEUUdfclNKaS10WVMzdkp0NC1nUm5zS0pUa1dRMA?oc=5",
-      "source": "Boston Real Estate Times",
-      "published": "2026-12-04T22:17:33+00:00",
-      "category": "Real Estate",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "High diesel prices continue to hamper NH infrastructure, housing costs",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWHh2ZEJVTW0tYUdaX2VLTTRmMEk3Mmw5djFSdTFqa2ZnYVNsek5mZmxTUWQ1dm1TaW1FTnBSWWprZ1BUc0RybkFMWkNFeEJDa0FjcHp3Z0trUVhEc3BPcGY4eFhIelR2ZnFsT01mZ2dLZTZSVkJScVl2VGVySjAtX19xcXRRUGJaclJrNFVoSnpYcUhtQnVpTEo4MVdXS1VJcHh0SXpSSWpEWW9yNDBDVkpMTkZJTzN1R0ExQzFzc256LVAySWc4YndVME9aNi1xZUlBWWU1QnJuUndYYy1Ta3Nnc3dkOGZmUDhpMXhfV0R4LTNMb0E?oc=5",
-      "source": "The Laconia Daily Sun",
-      "published": "2026-12-04T21:40:00+00:00",
-      "category": "Real Estate",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "74-Unit Worcester Apartment Complex Sells for $15 Million",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2hWeXQwb2w1Ul8zVDBtMFhVUEd1S2Z2M2kyMlUzeWVrbS1OSmNQS3BKRVBmYjNSMmdPaXlvTk5pb2pJeHZGcXdhazdEemxDRFhmQkZURkNYRFhOLUVvckozTTBMcmlTT3IzcnhmWndKdjcyRTJpUUZhTVhLS1JnZVREUElybER0RldvelFpSUpqbERwVVE?oc=5",
-      "source": "Boston Real Estate Times",
-      "published": "2026-12-04T21:13:46+00:00",
-      "category": "Real Estate",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Anne Louise MacNeil Obituary (2026) - Medford, MA - Dello Russo Funeral Home - Medford",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkNLand0a0tDSjlSbDZ3THdaY0RVS0t2VnVsWDREQklKOTlIdmFEUGZIQVpXc19PS2xRQno0TG4tcVdpcWFqVThvN2l6Yk5iV2k0ZzV5aDlJZlo1aTduWnpvUllJMk15SmVDYXFlZkxQSlRSWGdxTTVCOWJMT1V4Ng?oc=5",
-      "source": "Legacy",
-      "published": "2026-12-04T18:39:10+00:00",
-      "category": "Around Town",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Lady Vols sweep Winthrop to open NCAA Tournament",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVJOU3VPSFByOXdiMGZIZkJyM0U1QXB4LWg1bVJ1RGdYcExPeDFOTU1LVzZBcU5WbjRWdUZPeUlEZXhRaHRmdGV6U3NaMzNJOE5BclhEM09WNzJhdURXSWhCVEFQSmQweDM2emwzQnExNUpaMGk2RVVhdTVWaGQtbEJRWFhFQlBTTUY5TlVweGtrZzFVVEtuM3dxRGl4MGpfV1FKdXlkSQ?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-04T11:34:06+00:00",
-      "category": "Around Town",
-      "first_seen": "2026-12-05T11:01:53+00:00"
-    },
-    {
-      "title": "Danvers Boys JV Basketball @ Winthrop",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWMwZ3BMeDltc0V0cU11dlFZaVctQWRMV2lWc1VUREhMSlc4eTBMdUFlVlBJRUpvYzRDTUZ5OHRUUW5VdWJrWlpzSF9pdnBHMmlyMU94d0Zxc3FHRWh2NE1zbGpjLTlqc3Fhd2xxOUtrZkxPdGliRDcwbldfOVM4RmpVZlNRUkNiMUc1Skw3a29JbV9LSXdlYWpZTHJoYW9MckRfTFVhNzNzc1ltMnhiZXY3QVBhS1h5?oc=5",
-      "source": "MaxPreps",
-      "published": "2026-12-04T01:40:23+00:00",
-      "category": "Around Town",
-      "first_seen": "2026-12-05T11:01:53+00:00"
     }
   ]
 }
