@@ -1,124 +1,268 @@
 {
-  "updated": "2026-12-28T20:48:13+00:00",
+  "updated": "2026-12-29T17:56:59+00:00",
   "_help": "'categories' is refreshed automatically every day by the GitHub Action. Put your own hand-picked stories in 'editors_picks' (title, url, source, blurb) – those are never overwritten.",
   "editors_picks": [],
   "categories": {
     "Real Estate": [
       {
-        "title": "How to estimate the appraisal value of your home",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CWWJoZmJNeUs2ZENFaTIzVk9QLWFtWUJhaEdENk5Ud2N3c3V3ZjhpR25RWEhPSVFQbG5nM19XVXJoNGdUWEhQOWZEa2p5Qk5NUVpiRmtkQUd4ZzhNdDVjVXNPOFR1U3d3Rk1CNzBnODR5QVprMlJWYmFRUTRYQmvSAZMBQVVfeXFMUHp3LVNMbGJ4cWxKYVZ6VnhCb3paNkpFU1I5NVpvUzVuV0hoNWxEOXN5Yldzb3pjcE5URks2Mks5ZlAtTEUyRmhUM2tVdUlUYWNtVXR1QktQNk9Dbm1LNHdiV29rc3ctTGZIcUNFSjduVmNIQ3FxOG0xYjN0cGpmN0FubnFjR2NzZmdJaVhlTHF0eGNN?oc=5",
-        "source": "Boston 25 News",
-        "published": "2026-12-28T14:30:14+00:00"
+        "title": "Boston’s Top-Tier Office Buildings Gain Nearly 1 Million Square Feet of Occupancy in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUhWeXVXMjVkbE4yQVJ5X1BCeDZaWXFsWU0zN1M2UUZtdzQ5a1BXLTFnQ2NSUkhtbDBFTWRHdy1hVE82a0prWHpYSktJODhSeEtobEVBLTJRNjZjc2owUmlwald6Vk5OMTRDU21vRkhiVmY2SXVkLVhFLUE2aWgydDRmSE1WREtDVThlektDcW1rSW1hM1pUUFVLNC1vc3NhclVpQl85dC0yNFpHQllTMnA2T3BFSm5pMW9lZ2MwX0Y?oc=5",
+        "source": "Boston Real Estate Times",
+        "published": "2026-12-29T17:21:10+00:00"
       },
       {
-        "title": "The US housing markets poised for the biggest gains in 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdWJpS1NXaWdiaG9leE1abkhBNHV4OGxsLWJtMExGaGNwSE1jdWRmaFotNm82Vzk0OEZGSkFRNXF3RVdLYWJDVHRPTjJaTGVkRERhdDg4LTBDbEh2WjduYlNOQ0J6b3oybkdpbmFSaGNVWG9JN0ozWGNLRnlzYmQtMWkwMS1YeTDSAZsBQVVfeXFMTzZrUVBlQWZUVWZOaTRSRUhwQTZ5Uzlmak13dnBMUWs5VzdfendxUl8xZ0VZanlESy1jbmg5R1VQY1hqSkVjR2hWM19RV2dNUnJDVjFyVGRLSGx2RGlUQmpPRmpfNElZa1dGQUxGU1RIWUo0UlhoNmx2M1Z4UkhpMGNnZFB2NXZzSE93TUs1amZQVjZkNjdpS29lNmc?oc=5",
-        "source": "Boston 25 News",
-        "published": "2026-12-28T14:00:17+00:00"
+        "title": "NorthBridge Partners Sells Fully Leased Fall River Industrial Property for $9.5 Million",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb3dRQm5oUnB0RDR3V2RLcDYzS1BUZTVKb3dtZXo3ZXNERHJ4VFpON3ZUY3d6a2RtTjZ4RWhiVG9lZ012YUNiUkFWWmRzVkxqWU9CUDZtaW82djRlNHVPY0xNQktySjd1T3R2LUJUeGRYS1ZhczZ1RG9Gcmg0cGVFUmREUlIyU0dqMlc0R1pGaE5BbnRPbFhyZ25idmtabkIzdU92Uzd6a2k4dktacE9NaWhTMmE4ZGlDS1hHRHRn?oc=5",
+        "source": "Boston Real Estate Times",
+        "published": "2026-12-29T16:50:23+00:00"
       },
       {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-        "source": "Forbes",
-        "published": "2026-12-28T12:39:00+00:00"
-      },
-      {
-        "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRFRIQXE5am8yaTVIckE4TlFyTmJibk5raDhsYXdMY2NnenpQUTRSendSLVhyaHlHRmhlSmFMdVhEWFBwYU9wMUJqcjBqQ19kdDVuX1JReUQ4YVFLNGk3VHNucGJKRlFsOXBIUGQ1N2VTbW5fbFB5eXI1MlM2cGdzWmd3Q1EwZVB4WDhkVUFzY2xCS1lnUkp3a21xTUdtdFpXeHFnYkxqLUphcXRoNjB2N2JjWHBpUEIzdVctTnZoeUN4dS1SYlh1Sg?oc=5",
-        "source": "MarketWatch",
-        "published": "2026-12-28T09:58:00+00:00"
-      },
-      {
-        "title": "Boston Properties - Premium Office Real Estate",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aWXNvRkQ5UEh0Wnl0a0JSdGoxNHNIN0gzT0dpX0FPQnhWMDRLUlNJS0NuRnZJNGg0WDNaQ1doMk96cUE3ekhLRllDTFNUdw?oc=5",
-        "source": "yespress.io",
-        "published": "2026-12-27T05:05:53+00:00"
-      },
-      {
-        "title": "The ballot questions struck out. Now Massachusetts lawmakers are looking at housing reform.",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRUdjRjczWnBZTWpRYVN0QjlYN01lRGlSZ05aTzdRZFRaVlh5MmE3S255V0RpTzZpUTF5eDJwQVN3LWFLWHhxeUxuX3RtWjFVTzBuNzZ0NWJDYVpVSmU4MktBdnRJY1FCZVEyZmNMTHBTeENpeUpaWU5iTkhwM3dRdzVlSQ?oc=5",
+        "title": "Cape Cod’s luxury market has a pulse — for the right price",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONU00TWtuaGxKRzJlVmE5VGtRWXdDQkQ2RldLVW1wRWR3WXNGRml1Ny1mZENrWXJEaHFMUWE5T056T0pyMm8xeVlEdXBObkJid1BuNGUwLVE4YlhNaldUWVNDUW12VEJ5RzRyeEhWSlVtZVFEaGtkWVJ5OHNQSWJiQjBhT1RCVWlpRlZYeHJXaDU?oc=5",
         "source": "The Boston Globe",
-        "published": "2026-12-26T21:37:00+00:00"
+        "published": "2026-12-29T16:30:00+00:00"
+      },
+      {
+        "title": "Downtown Crossing’s office footprint shrinks as focus on housing continues",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkNtUjVyREFoSGl5T1ZrSjcxZFk2aUlDZm1ZRy04c25sc3B3dFBhQVQtZHNHMVlWdTU1UWNCY09FRzNBSDlxZ08wQ0pjczJuVDI4ZnZfRlp4RDVCUWxvNlFVVHlZbWduc2tTZ1ZpOWpqRS10TjI4ZWZwVFdtdF8zSWdqMnZXTkJTdEF6TVotTjhRamxXV0hBbzN1eEtjSTRtanc?oc=5",
+        "source": "The Business Journals",
+        "published": "2026-12-29T14:24:00+00:00"
+      },
+      {
+        "title": "Five things we didn’t see coming in Boston business in 2026",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRVJVUzV3Q0tJaG5Ia2ZaTV9PbjBUSDRZemdnYjNGbVNlVl8xTldINXJoREZrSklPbkUxQzVmU1dRS0dDLU1oSUV5Rk1Zb0ZzZk51ejFyMVNYUEh1bTdDaWJ2R1dpZzRhM2hMSWhkX1o4OVZaX1pVSFRFb3ZZd050QXhGSlZTbjA1cC1WdEtiZTE?oc=5",
+        "source": "The Boston Globe",
+        "published": "2026-12-29T13:49:44+00:00"
+      },
+      {
+        "title": "Musk and Massachusetts: The Tesla deal that was not to be",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmNFdHJpejY3ckw2bUJheml6S0ZYQVBBeUtHakNHaE5fTjU0eXZUazkxM3hRc1NRYzhiVmFiRzR0WE5KLU1QeEc0THBoZVdmN21nb3VRZ1ZDckRBeEx3STlTNm05cVEwc3BvOVItY0lCdnZ1djdKYjJNSURXM0NMYjczWWVCZnhmU0VrVG4wOXk?oc=5",
+        "source": "The Boston Globe",
+        "published": "2026-12-29T12:16:45+00:00"
       }
     ],
     "Boston": [
       {
-        "title": "Power outages climb in Mass. as nor’easter’s whipping winds topple trees, down wires",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTRsV1pNUzNkU1Raay10U2NwRDhGYkZxaE5SS29IdUdJaGRwX05HNUk1UEZUOW5lUU9wTlhvRVI0Xy1NeGhkTE13RFJDTGdaZ2dlM1VuakcydWgtUTA3aGVIMS14NWphWWQ0VlpSOXhnd2hmM3R4bEptQjE4UUN2c3Y3RjFNSU5BSWFEMmFmMUNaVy00cjRWS3F6LVphYlVNbXEzNFhnM05hWGJ2aU9POEF3QlFOX3ZmaGJuS2Zoc1ZGNkJLTWZfMEVyMmY4RjNpT2JiczhMVTRuQdIB7gFBVV95cUxPRnRyejJQLVBfVmRWbDNHQzhsdzhiMTJvcV9VTTdSVXBsZlB1aEhBS2Fld2V4UnRTTjl4V1l6TnZHVThlN3R2QkdlQS1hLTkzRkgwVFo0ZVFVNEw2b0VCYW1vZ1pnVXNCdlhJVFhPa2hWUVJ5MWVsNFF6b0RJTjZhVk56YnRoWVR5MkloLXVOcG15VDZFNGNhY1pyNVVnTkF6QlpvLTk4YnFLQWFGNE5EUThRbkJDdFp2UWFqVFd1UVhJRWlsd094cFdMTkgzWE5nc3FjUmhFdmlmcFNTemlUaFJRLWk2TXdGT0toTl93?oc=5",
+        "title": "Loose houseboat drifts onto rocks near Logan Airport runway during Boston nor'easter",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0VUMGFGYWpEdjVfRDdjMFNMUU1BemQwYWJ6Uzg2ems5ZGE4RjBWVUtnb2VPcTZRSENJeWNLM2xyQXNJOWE1Yk1DeUdjWVd4djBkUlJoWkU2bzN2bTZudVk5VUVBSHZhNVZ1ZWFZTU1CREFtaUtjNjhTNUg5NGhtR3d0Zw?oc=5",
+        "source": "CBS News",
+        "published": "2026-12-29T17:48:50+00:00"
+      },
+      {
+        "title": "Celtics can close December by making history",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXZhUjg3RmtLVGVlQkcwS3RMR3VxT0N4dWhhSzN0UmtpYzdDY25TaDNWUEV6azVaN2libkJ6TG9xajI0NDdSZGtwY0JMZ2hfWnRhTzJzLXRtb2lsMUpaUFNibGUyTWhNZTA4eUx2NkQ1TWFidWowSUxtbXpnaW93UVFydC1uVXhIaVV0ZA?oc=5",
+        "source": "98.5 The Sports Hub",
+        "published": "2026-12-29T17:38:12+00:00"
+      },
+      {
+        "title": "Boston 25 News. . WATCH LIVE: National Grid gives update on power restoration efforts after destructive nor'easter.",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObE5jb3BJMTJOdHdWdkRNenpFd2FTTU9pdzV3R0xxbS1KemRicXp3ckhvTUV4RzdLV2RTLVhLSk4wT1dtYUJLeGdJYllKZms4ZTZYSzVOaHNWVzAyY1BmWjV1NkpTbHNzRGpqYWFqMlJ5dnpFU2RDaDdYdTlTMjdIN2ZVWHRzMmdzdE1oWFM3SElJRGNEZ1hxM2IwZXAtMTFVVVJzTU9GWDNBNEk1WUJtNlZ4VUtwbXNzSlZTSkNqcHR3NEo1ODNqdWduY1oxTmFjd0h3STk0SVJYNG8?oc=5",
+        "source": "Facebook",
+        "published": "2026-12-29T17:33:30+00:00"
+      },
+      {
+        "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
         "source": "Boston 25 News",
-        "published": "2026-12-28T20:38:29+00:00"
+        "published": "2026-12-29T17:07:54+00:00"
       },
       {
-        "title": "Man charged in killing of 89-year-old woman during Merrimac home invasion held without bail, collapses in court",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0xWRjZiaEtQZWRLX21yc3U1Um85eXFTU0NxQy11V0JLcmRTcU5KRWhvMG9lYnNVRWFlay1GU1dqWkRTYnhBbGlZbGo3eWZiUTk0QVZOd0pvSjVCcEJwSm92cEpycGlKbWhRaGtwSjN6dVFWNnBEOWpaMW9hMHBsT3g1NWt3Z2NqdTI5dFNyUQ?oc=5",
-        "source": "The Boston Globe",
-        "published": "2026-12-28T20:37:30+00:00"
+        "title": "Commentary: Beacon Hill moves the goalposts on pension funding",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QQUZqV3A1TmhKNGN0UUM5cmdCWFQwNW9qVkNsWXpXM0VVRU9iT3JsckNHTWxCWmoxck5SQkc4OFNlRGJQQ3RRbGU0cnJVSzhmbFA3YkNRY2RJcXRrSDRYUFJkY3R1UVQwdE15c0VJbUxQZlpj?oc=5",
+        "source": "The Business Journals",
+        "published": "2026-12-29T17:04:00+00:00"
       },
       {
-        "title": "Back-to-back storms raise coastal flooding concerns along North Shore",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM1Z6a2FfdVFMMXNZeXM0VERJX2M1a3NHbFY5cDVpQzlHOTZfdnRVbzEySDVxNlRId1NUSWZwYmNjeEYzX3V4NkdnMlZ1QU1QUGRwb1lRSmVXUmJNRUFiZkQ5Ui1mc3NLcWN2QVRkaXA4YnRrUENvekRzX2dnZE85d0pGSWRwYTdIM2hsMUhCZXg1THhybWd6eEJvQ1BQU2dHOG5jaXc1TWdOSHdMb3RLUEhJTW80MlBGSXAxbkRjMXVmRnZUMGtzWVhuSXduT1lRZWlV0gHnAUFVX3lxTE84WHNLYkg4NDZiWEoyRXRPcnM2dXhPRFVZZzhmRmJhU3JfMVNuV3VXenBSX04tOTVZelVrV2xzWGlKZzN6N19qaEwwRUxfNXAtSE5jRXd1Q0Z2dGNQbk9mUzhJaW1uT3N6eFRBb2ZsZ3NxaURPR3BqVHQzdzZfUUhfdUx0UDNNWVU5MlFEdTh5N1UzTTJFUDdSb2h3cS0yQzU2bEZfajJMU1lXNjF2OXh6RXY3OEZWWHZqN2U3V2xPNVZNU2xBRmlrY3dBVkoyU1VZQmlYaUw1YkRKOHIxMS1VQXVvNnBNZw?oc=5",
-        "source": "Boston 25 News",
-        "published": "2026-12-28T20:25:46+00:00"
-      },
-      {
-        "title": "Bertucci's fast-casual location in downtown Boston has closed",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHNUdHZVMW5FOEhDNmF6QmJKT3NxX2tTVlNoRkJDX3k3cGEtTmtQUmFwUHJ3ZmJTbndhZ0U4Mms0cG12dkJqYjRUOGJnQ3JfSVEtdjR4ajBrNzNJYnVwcmdfNWNKS3RQai1UQTM0TmNpN2RCZmdwSENkVzRWcmtoRVhaY1N6Vm10NXVGb3NURThOY2J0UF9pRGx2cjBEZkVwRFNwc19PT2dfZ9IBsgFBVV95cUxPSWRvaXJIbF8xeWhEZTljU1UyVGVjN0w2VFdIcGRtU3c5RGNHTnVHSXRyUm5jUW13Si00bHdlLTBtdm00bkEzWk9pd1Q3RkdadE1RZ19rVWw0bjQ3cEJhdmZwV1k1UDlBUFF4UHpyTndlOWVMbUJodEtlRmVVRkNabzJ5eGxESEFHMXBiV0JEYTEzZ3U0YmVNR1ByOTZ6RUFkNE82RHh0NTJvclV2Z3M1bWJR?oc=5",
-        "source": "NBC Boston",
-        "published": "2026-12-28T20:09:35+00:00"
-      },
-      {
-        "title": "Nantucket home with private beach sells for $31 million",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3dYdE81cDdoMmFqaDlvTUQwUE1FZkE2SC14cm0tc2hGcXdHcFoyZjdvRFZZTnBMdEM0RkFNWGNVUEFDMWFQbHJaQUs4RFI0LWtPUjRNRHdlZTkyNmQ4VkxFbDVsNExUc0lJWE90R2NGeU1iSjRLWHJhWU5FcW5GeWRRRWRaMnZPdGMxRDJKczhDd2VZV2w0Ry0ydHYwNjNjQnVsbG9NTnl6ZWV0OXg2eUhnc9IBuwFBVV95cUxOcHFQQTA5THlNcFVERXNNNTczVldPd0VrMzN0TFNqcGVmT1hNckkxRTdZU0hCS01wOEFfTXRCT0E5TnZEMmFmdi1HdDFPc2pYcUM5T3UzZk16QnR0ckhhdGRQZE5ZZE5ITDFZYTRvbEoxTmtYaWVmLVBzMHVEZFdTUzRvRVVDUzMxYkVTRWtzQmZlVEtaU1ppWmg5MUExZGxscEFEMXNlVDV1MkNJbWp3QThjN1ZSQjhqU0xr?oc=5",
-        "source": "NBC Boston",
-        "published": "2026-12-28T20:05:50+00:00"
-      },
-      {
-        "title": "Nor’easter batters region with strong winds, rain",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTNoV0N5UFBKU2dJazFqOEJMcnhuanRXRFNlS0ZwSHA1anZ5QmNnTnFsWTl2VEsxTUtLOWVFXzNtLURxVU5wMmFRdndzcVByY3h2SGM4cEVFN2kxaXlYcVphUWhGRkNoejVEZG9XRDhhaFMtdllPQ0EzVkEzRlAxbDFLSFNoRmpSS053d1JDcw?oc=5",
-        "source": "The Boston Globe",
-        "published": "2026-12-28T20:03:45+00:00"
+        "title": "How can Patriots Tommy DeVito bounce back against Broncos?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJyT29WSUpMV1Y2RlhzcFo3di1zT01IRWNYWkt2LVVVTXhqVm9QalprWmsyVVpxcFJZZDYtaXNkd1JOeUhZXzZqZUt2VVFIZUFyd0JPY2lpTHc2X2c4bWJFd3NnRmZoTWhlNF9zVWltb3dDSVhibFoxbUhLaGp0MUoxSnpyNTdvOGs2VG5pNW5tanZTb0NrajVWMA?oc=5",
+        "source": "CBS News",
+        "published": "2026-12-29T16:56:00+00:00"
       }
     ],
     "Around Town": [
       {
-        "title": "Las fotos más memorables de Boston en 2026",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdncwMVRQNmUxTF9MUnlSOXZtTFVFTUhia2ZGbkllaUpMMExRT1Zqc1JtaVJ0MDdGSGZSNUQxVk5wS2tVaHBtNW1tQXFqbkd3SGxXaUlISm84RWM1TUg4eEJQZ1ZuNUR4LUc2NEwzR3l0aC1rakZZcWJiLWR6NjktbzRHLWlWWDNPY1c4NHdsMHRCY1lkVUdZY21hUmtESUE2bzMzZEFwdWtDcUHSAbMBQVVfeXFMT1VyLUc1SFZxR0d1MmFjQkluY0tHazlHZVRobzZ4NUZxeXF3cVRKWkJ2TWx1RGppX0dOYWNUVWxXcG02UVZ3RFRYT3p6bV8xU1JSZ29rekRHNGNsRE1JSWY3b3pGZnZkTl9pdmx5eEhvakRsMkVuZC1QTUdNUGlQU3hEMEQ4TVVReU05X2xoNzNVaEIzQ0E3bFZuLXl1MW1PZGswV0hyeWtlTjFIbkFGMFZVMlU?oc=5",
-        "source": "Telemundo Nueva Inglaterra",
-        "published": "2026-12-28T14:06:43+00:00"
-      },
-      {
-        "title": "Morris College Hornets vs Winthrop Eagles Picks, Prop Bets For December 28, 2026 - NCAAB Predictions",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52bnQ1R2VDX3I0MnNBc2Ryc0VQTUsyT3BJV1Vza3lvZzhISUI3ZHBlaWw1bXN2OGxsQW1hVktTaGlSOFJZOENhaFV3UU9iTlpZc0NuZWVfd01uc3pmMXpSeDFPazdJOFdsM2N2alNTVnBLbXNH?oc=5",
-        "source": "Covers.com",
-        "published": "2026-12-27T17:47:00+00:00"
-      },
-      {
-        "title": "Person refusing to leave bus in Watertown, Watertown MA",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0VxWDZyaER3XzgycmhDQndQNEx0Qkk3SWRKempwX2lNbDVSbTFtZWR3Y3FncnF0dFJTODVacTJyZEd1NTQ4R0IyTlZXbzdMWUE2QkpKaFl6bUNiR1lzb2I1cG9DSFlRWTFNY0JBTUZwdlJFblhMWHFWUmZZS1Q5VTk0dEFoNlU0b1BFQXlsSWtoYzFLOE0wMHhnMWh0M0R4MUdRcGlRTGVvNXhaY0R5cmZB?oc=5",
+        "title": "Damaging Nor'easter Leaves Tens Of Thousands Without Power In Massachusetts",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXVkTFdSSXdHSkxwTFl1LUd2b3o3MklUMHpGcDB2dHhhcFk2SXB4SjR1bFY2NjVBaVBvX3lrT1FXMUdESER3T2E4QUhSeDdsOS1QUF9GV1ducndpMkRDQjJLem1QcmFKWlF0bTdBSXRmOVYzZ192ODVXN2VnOHlrV3NLSnZOQWlMY28yOThNLWY3cjBWTTdUUm5pTU5DWmJOc3BiNjhTWWozVy1CRzNXVkw1NFdFZ3FXcmdNUmpNUnB4Wm5SdEw2dThUMGNZZ2stMENHeTJXb184eXFq?oc=5",
         "source": "NewsBreak: Local News & Alerts",
-        "published": "2026-12-27T13:03:21+00:00"
+        "published": "2026-12-29T16:03:12+00:00"
       },
       {
-        "title": "George M. Chinafat Obituary | Ruggiero Family Memorial Home | East Boston, MA",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVRfeGdwMVgyYXN0bjBPWDBZYmxBLUtPQnlLWWhreXBxZGJNNnB1NHJUdURDMmFRdlZLUU9VSmxOUEJ2bVIzbXlnYTk3UmpwSjJaNDJKaDdHdFFZQXQxU1NvbFUyelM1RkYwRFEtRG8xbHNWb2ItRGlzNUhYaVJMbTk2b21SQ1k0UnJlTXRPV0tyOE5JMVB5b3BNVzF6SGRGSUZjSzFVUDNzZ2ZEaTF1WmVjeEROcmlKOU9tNQ?oc=5",
-        "source": "Tribute Archive",
-        "published": "2026-12-27T08:00:00+00:00"
+        "title": "Winthrop vs ESAT Boys Basketball - Jan 5, 2027",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWI3TldVaExBc0tQdkRHSldsUEpRSEZPeWktZnM2SGdjUGJFNVpnUmYxMzdLeUs4bFFveko1LUxpYWtmVXZSclpnbXliQV9vMGJzU0lHVGJ0eEtsZm56UzJoZTZsaXBIU05UUW4wNGdiYllBOUlnQjV2QnZGdW01Mk5pTUFmRkF6ME9udmVSQWUxb1U?oc=5",
+        "source": "Sports Illustrated",
+        "published": "2026-12-29T15:11:25+00:00"
       },
       {
-        "title": "Marblehead Boys JV Basketball @ Winthrop",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnloTHFNM0hXbEtkZ3B5UDZnZEtRaG9TMC1FbGVyLWs4VER3WUJyRGxGZkxJSy0tOWM3UmNWTzBsLVB2LVk2YTFFUmU3ZEx2LXRxVVR6LUlBVEdoMnVrby1SQzdzNUdSdjFSMC0tY2JUUnRodlVhS2dEVGNIVGQ1UmQ3a2xERnRQZEQ3T3lXcS1tOHZIT2E4VHhPdU5URDlVM1RQY2p5RzhDcmpyWS1MNG5IOFBiblJfRTZN?oc=5",
+        "title": "Linda (Nowich) Forman Obituary",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00bkpBMGhfSnRpSUZQTEFUVWl4ZUlzTUh5a2dhY0lRS3Frc0tZTXhONU5FTUkwMjJ6Szl4amZMOFdRRDJEdFN2bDY3ZzFtQ2dpYkIyV05KVXd1U1NJUFliRkJvVQ?oc=5",
+        "source": "Taunton Daily Gazette",
+        "published": "2026-12-29T14:47:56+00:00"
+      },
+      {
+        "title": "Ipswich Girls Varsity Basketball @ Winthrop",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWQ4SVl0UnFoWUcxbkx3YkpIS3RidzdMVEMxYTIyZDVKN3FOLTNMMXhnYWhzZnhvTm9kbmJ4YlcxU3cxM2luSXNTbFVCVWhMSmRTNlhBSWJfQTlnWVoxd0M5eDVacjdqazNfU3RSOGM1QkY2U1VGZXFHUjB3QnBWTE9HaTRiRWFnU3BIMnZGeEo2bWJJSXU1Q0JHNlpncUlrOVpSNDJLajhUd0R3aGxmMDExLWhIX1ZNdXU3VQ?oc=5",
         "source": "MaxPreps",
-        "published": "2026-12-27T04:54:51+00:00"
+        "published": "2026-12-29T06:48:40+00:00"
       },
       {
-        "title": "Arlington Catholic Boys JV Basketball @ Winthrop",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmVRTzNYWkhiMEt1alQxYU5GcWtsNHlISXdDVE9hUmd1WGNIWDlDR2FHZkR3SHJyUF80dFlwdzcyWUJrN0pWeGJOM1Vzc2gzRm1malZNMEdPbkdiUWVZeWhoUTFuZUdNdjVmcFlnTWpQZUIwbXB0NFdSQnNYdnFaektxcEhaNmx3dFV0VUtVTW1tSkZqQnZnaElqZ0hmM1ItZTNoX25PMF9WTWhvTmdMRWVFMUdxUC1UMFZ2YklramQwVEJVNUE?oc=5",
-        "source": "MaxPreps",
-        "published": "2026-12-27T03:22:36+00:00"
+        "title": "Ipswich vs Winthrop Girls Basketball - Dec 29, 2026",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEZvRFJFZHlxMzMwU1p3M3psV0RoOFZ2NFFpdkxNUlZRTWFrcTNLWWdnRlVtYlI4UTE0d1N0T25VWURic2xaUkZxMmJhNDNCWW5td3dEQXkzb2kzcXVWWVRwbFVDNU9DVFIwX1U2ZkdUbWw4SXdOdFRUNUVYUThSSVgxa0tiY1pHVmdvZWRTY0tRM1NJb1VCaTQ5eC01M0EydTlF?oc=5",
+        "source": "Sports Illustrated",
+        "published": "2026-12-29T04:42:09+00:00"
+      },
+      {
+        "title": "Roundup: Saugus downs Winthrop to advance to championship game",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzBHRHZYSHBzWi1hUTBoUjZvNjlJLUR5elVLbHAwV1dmZXBaa0RKaHJUMmpnVGVxbWotTTdEV0l0SFFBU1JNamtCT3BGaEk3TWxjcm1yQ3BMTHRWMHVValgxYzhwbkdjbWk5ZHJMQ1phb1Q1UXhlTzZFTjBKRldGTXc0RkR4Ulg4WkhjclRrZnZwZS1Rd0p3QXJR?oc=5",
+        "source": "Itemlive",
+        "published": "2026-12-29T02:30:24+00:00"
       }
     ]
   },
   "pool": [
+    {
+      "title": "Loose houseboat drifts onto rocks near Logan Airport runway during Boston nor'easter",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0VUMGFGYWpEdjVfRDdjMFNMUU1BemQwYWJ6Uzg2ems5ZGE4RjBWVUtnb2VPcTZRSENJeWNLM2xyQXNJOWE1Yk1DeUdjWVd4djBkUlJoWkU2bzN2bTZudVk5VUVBSHZhNVZ1ZWFZTU1CREFtaUtjNjhTNUg5NGhtR3d0Zw?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-29T17:48:50+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Celtics can close December by making history",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXZhUjg3RmtLVGVlQkcwS3RMR3VxT0N4dWhhSzN0UmtpYzdDY25TaDNWUEV6azVaN2libkJ6TG9xajI0NDdSZGtwY0JMZ2hfWnRhTzJzLXRtb2lsMUpaUFNibGUyTWhNZTA4eUx2NkQ1TWFidWowSUxtbXpnaW93UVFydC1uVXhIaVV0ZA?oc=5",
+      "source": "98.5 The Sports Hub",
+      "published": "2026-12-29T17:38:12+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Boston 25 News. . WATCH LIVE: National Grid gives update on power restoration efforts after destructive nor'easter.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObE5jb3BJMTJOdHdWdkRNenpFd2FTTU9pdzV3R0xxbS1KemRicXp3ckhvTUV4RzdLV2RTLVhLSk4wT1dtYUJLeGdJYllKZms4ZTZYSzVOaHNWVzAyY1BmWjV1NkpTbHNzRGpqYWFqMlJ5dnpFU2RDaDdYdTlTMjdIN2ZVWHRzMmdzdE1oWFM3SElJRGNEZ1hxM2IwZXAtMTFVVVJzTU9GWDNBNEk1WUJtNlZ4VUtwbXNzSlZTSkNqcHR3NEo1ODNqdWduY1oxTmFjd0h3STk0SVJYNG8?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-29T17:33:30+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Boston’s Top-Tier Office Buildings Gain Nearly 1 Million Square Feet of Occupancy in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUhWeXVXMjVkbE4yQVJ5X1BCeDZaWXFsWU0zN1M2UUZtdzQ5a1BXLTFnQ2NSUkhtbDBFTWRHdy1hVE82a0prWHpYSktJODhSeEtobEVBLTJRNjZjc2owUmlwald6Vk5OMTRDU21vRkhiVmY2SXVkLVhFLUE2aWgydDRmSE1WREtDVThlektDcW1rSW1hM1pUUFVLNC1vc3NhclVpQl85dC0yNFpHQllTMnA2T3BFSm5pMW9lZ2MwX0Y?oc=5",
+      "source": "Boston Real Estate Times",
+      "published": "2026-12-29T17:21:10+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
+      "source": "Boston 25 News",
+      "published": "2026-12-29T17:07:54+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Commentary: Beacon Hill moves the goalposts on pension funding",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QQUZqV3A1TmhKNGN0UUM5cmdCWFQwNW9qVkNsWXpXM0VVRU9iT3JsckNHTWxCWmoxck5SQkc4OFNlRGJQQ3RRbGU0cnJVSzhmbFA3YkNRY2RJcXRrSDRYUFJkY3R1UVQwdE15c0VJbUxQZlpj?oc=5",
+      "source": "The Business Journals",
+      "published": "2026-12-29T17:04:00+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "How can Patriots Tommy DeVito bounce back against Broncos?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJyT29WSUpMV1Y2RlhzcFo3di1zT01IRWNYWkt2LVVVTXhqVm9QalprWmsyVVpxcFJZZDYtaXNkd1JOeUhZXzZqZUt2VVFIZUFyd0JPY2lpTHc2X2c4bWJFd3NnRmZoTWhlNF9zVWltb3dDSVhibFoxbUhLaGp0MUoxSnpyNTdvOGs2VG5pNW5tanZTb0NrajVWMA?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-29T16:56:00+00:00",
+      "category": "Boston",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "NorthBridge Partners Sells Fully Leased Fall River Industrial Property for $9.5 Million",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb3dRQm5oUnB0RDR3V2RLcDYzS1BUZTVKb3dtZXo3ZXNERHJ4VFpON3ZUY3d6a2RtTjZ4RWhiVG9lZ012YUNiUkFWWmRzVkxqWU9CUDZtaW82djRlNHVPY0xNQktySjd1T3R2LUJUeGRYS1ZhczZ1RG9Gcmg0cGVFUmREUlIyU0dqMlc0R1pGaE5BbnRPbFhyZ25idmtabkIzdU92Uzd6a2k4dktacE9NaWhTMmE4ZGlDS1hHRHRn?oc=5",
+      "source": "Boston Real Estate Times",
+      "published": "2026-12-29T16:50:23+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Cape Cod’s luxury market has a pulse — for the right price",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONU00TWtuaGxKRzJlVmE5VGtRWXdDQkQ2RldLVW1wRWR3WXNGRml1Ny1mZENrWXJEaHFMUWE5T056T0pyMm8xeVlEdXBObkJid1BuNGUwLVE4YlhNaldUWVNDUW12VEJ5RzRyeEhWSlVtZVFEaGtkWVJ5OHNQSWJiQjBhT1RCVWlpRlZYeHJXaDU?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-29T16:30:00+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Damaging Nor'easter Leaves Tens Of Thousands Without Power In Massachusetts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXVkTFdSSXdHSkxwTFl1LUd2b3o3MklUMHpGcDB2dHhhcFk2SXB4SjR1bFY2NjVBaVBvX3lrT1FXMUdESER3T2E4QUhSeDdsOS1QUF9GV1ducndpMkRDQjJLem1QcmFKWlF0bTdBSXRmOVYzZ192ODVXN2VnOHlrV3NLSnZOQWlMY28yOThNLWY3cjBWTTdUUm5pTU5DWmJOc3BiNjhTWWozVy1CRzNXVkw1NFdFZ3FXcmdNUmpNUnB4Wm5SdEw2dThUMGNZZ2stMENHeTJXb184eXFq?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T16:03:12+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Winthrop vs ESAT Boys Basketball - Jan 5, 2027",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWI3TldVaExBc0tQdkRHSldsUEpRSEZPeWktZnM2SGdjUGJFNVpnUmYxMzdLeUs4bFFveko1LUxpYWtmVXZSclpnbXliQV9vMGJzU0lHVGJ0eEtsZm56UzJoZTZsaXBIU05UUW4wNGdiYllBOUlnQjV2QnZGdW01Mk5pTUFmRkF6ME9udmVSQWUxb1U?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-12-29T15:11:25+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Linda (Nowich) Forman Obituary",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00bkpBMGhfSnRpSUZQTEFUVWl4ZUlzTUh5a2dhY0lRS3Frc0tZTXhONU5FTUkwMjJ6Szl4amZMOFdRRDJEdFN2bDY3ZzFtQ2dpYkIyV05KVXd1U1NJUFliRkJvVQ?oc=5",
+      "source": "Taunton Daily Gazette",
+      "published": "2026-12-29T14:47:56+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Downtown Crossing’s office footprint shrinks as focus on housing continues",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkNtUjVyREFoSGl5T1ZrSjcxZFk2aUlDZm1ZRy04c25sc3B3dFBhQVQtZHNHMVlWdTU1UWNCY09FRzNBSDlxZ08wQ0pjczJuVDI4ZnZfRlp4RDVCUWxvNlFVVHlZbWduc2tTZ1ZpOWpqRS10TjI4ZWZwVFdtdF8zSWdqMnZXTkJTdEF6TVotTjhRamxXV0hBbzN1eEtjSTRtanc?oc=5",
+      "source": "The Business Journals",
+      "published": "2026-12-29T14:24:00+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Five things we didn’t see coming in Boston business in 2026",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRVJVUzV3Q0tJaG5Ia2ZaTV9PbjBUSDRZemdnYjNGbVNlVl8xTldINXJoREZrSklPbkUxQzVmU1dRS0dDLU1oSUV5Rk1Zb0ZzZk51ejFyMVNYUEh1bTdDaWJ2R1dpZzRhM2hMSWhkX1o4OVZaX1pVSFRFb3ZZd050QXhGSlZTbjA1cC1WdEtiZTE?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-29T13:49:44+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Musk and Massachusetts: The Tesla deal that was not to be",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmNFdHJpejY3ckw2bUJheml6S0ZYQVBBeUtHakNHaE5fTjU0eXZUazkxM3hRc1NRYzhiVmFiRzR0WE5KLU1QeEc0THBoZVdmN21nb3VRZ1ZDckRBeEx3STlTNm05cVEwc3BvOVItY0lCdnZ1djdKYjJNSURXM0NMYjczWWVCZnhmU0VrVG4wOXk?oc=5",
+      "source": "The Boston Globe",
+      "published": "2026-12-29T12:16:45+00:00",
+      "category": "Real Estate",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Ipswich Girls Varsity Basketball @ Winthrop",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWQ4SVl0UnFoWUcxbkx3YkpIS3RidzdMVEMxYTIyZDVKN3FOLTNMMXhnYWhzZnhvTm9kbmJ4YlcxU3cxM2luSXNTbFVCVWhMSmRTNlhBSWJfQTlnWVoxd0M5eDVacjdqazNfU3RSOGM1QkY2U1VGZXFHUjB3QnBWTE9HaTRiRWFnU3BIMnZGeEo2bWJJSXU1Q0JHNlpncUlrOVpSNDJLajhUd0R3aGxmMDExLWhIX1ZNdXU3VQ?oc=5",
+      "source": "MaxPreps",
+      "published": "2026-12-29T06:48:40+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Ipswich vs Winthrop Girls Basketball - Dec 29, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEZvRFJFZHlxMzMwU1p3M3psV0RoOFZ2NFFpdkxNUlZRTWFrcTNLWWdnRlVtYlI4UTE0d1N0T25VWURic2xaUkZxMmJhNDNCWW5td3dEQXkzb2kzcXVWWVRwbFVDNU9DVFIwX1U2ZkdUbWw4SXdOdFRUNUVYUThSSVgxa0tiY1pHVmdvZWRTY0tRM1NJb1VCaTQ5eC01M0EydTlF?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-12-29T04:42:09+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
+    {
+      "title": "Roundup: Saugus downs Winthrop to advance to championship game",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzBHRHZYSHBzWi1hUTBoUjZvNjlJLUR5elVLbHAwV1dmZXBaa0RKaHJUMmpnVGVxbWotTTdEV0l0SFFBU1JNamtCT3BGaEk3TWxjcm1yQ3BMTHRWMHVValgxYzhwbkdjbWk5ZHJMQ1phb1Q1UXhlTzZFTjBKRldGTXc0RkR4Ulg4WkhjclRrZnZwZS1Rd0p3QXJR?oc=5",
+      "source": "Itemlive",
+      "published": "2026-12-29T02:30:24+00:00",
+      "category": "Around Town",
+      "first_seen": "2026-12-29T17:56:59+00:00"
+    },
     {
       "title": "Power outages climb in Mass. as nor’easter’s whipping winds topple trees, down wires",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTRsV1pNUzNkU1Raay10U2NwRDhGYkZxaE5SS29IdUdJaGRwX05HNUk1UEZUOW5lUU9wTlhvRVI0Xy1NeGhkTE13RFJDTGdaZ2dlM1VuakcydWgtUTA3aGVIMS14NWphWWQ0VlpSOXhnd2hmM3R4bEptQjE4UUN2c3Y3RjFNSU5BSWFEMmFmMUNaVy00cjRWS3F6LVphYlVNbXEzNFhnM05hWGJ2aU9POEF3QlFOX3ZmaGJuS2Zoc1ZGNkJLTWZfMEVyMmY4RjNpT2JiczhMVTRuQdIB7gFBVV95cUxPRnRyejJQLVBfVmRWbDNHQzhsdzhiMTJvcV9VTTdSVXBsZlB1aEhBS2Fld2V4UnRTTjl4V1l6TnZHVThlN3R2QkdlQS1hLTkzRkgwVFo0ZVFVNEw2b0VCYW1vZ1pnVXNCdlhJVFhPa2hWUVJ5MWVsNFF6b0RJTjZhVk56YnRoWVR5MkloLXVOcG15VDZFNGNhY1pyNVVnTkF6QlpvLTk4YnFLQWFGNE5EUThRbkJDdFp2UWFqVFd1UVhJRWlsd094cFdMTkgzWE5nc3FjUmhFdmlmcFNTemlUaFJRLWk2TXdGT0toTl93?oc=5",
