@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-24T17:14:53+00:00",
+  "updated": "2026-12-31T17:52:15+00:00",
   "_help": "Edited from admin.html → Market. Mortgage rates refresh automatically (Freddie Mac weekly survey via FRED). Fill in local_stats values to show them; blank values are hidden.",
   "rates": {
     "30yr": {
-      "rate": 7.21,
-      "date": "2026-12-24",
-      "previous": 7.15,
-      "change": 0.06
+      "rate": 7.25,
+      "date": "2026-12-31",
+      "previous": 7.21,
+      "change": 0.04
     },
     "15yr": {
-      "rate": 6.59,
-      "date": "2026-12-24",
-      "previous": 6.55,
+      "rate": 6.63,
+      "date": "2026-12-31",
+      "previous": 6.59,
       "change": 0.04
     }
   },
