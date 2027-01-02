@@ -1,90 +1,96 @@
 {
-  "updated": "2027-01-01T18:10:48+00:00",
+  "updated": "2027-01-02T16:53:55+00:00",
   "_help": "'categories' is refreshed automatically every day by the GitHub Action. Put your own hand-picked stories in 'editors_picks' (title, url, source, blurb) – those are never overwritten.",
   "editors_picks": [],
   "categories": {
     "Real Estate": [
       {
-        "title": "Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and Boston",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmZ0M2VU95SjgxQUV5bEJjWEhKLUFYV0pzMzh3SUZ6QnlkSlFVQjFQaWhFSFRoS3hJZ2d2T2RON01sdmtfNzkxeEYwUEc3ajg?oc=5",
-        "source": "Yield PRO",
-        "published": "2027-01-01T15:54:47+00:00"
-      },
-      {
-        "title": "DivcoWest",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsbjEwbFRvM2JXTWtGeWxlN1AzUFBObm0wQkRDRjVYeVhFcmV6VWJRV3VqVk9rQmM0bktYZ3Z1aUFPOEk?oc=5",
+        "title": "Coco, Early & Associates - Two-state real estate brokerage",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85bWpmQWR6M1h1ZXFaSG1KcE1UdFpBRTZKa3hKZEdORVNjVUdabG5IMjBWeU9oSExRRm85YXhBbzd5anpXTkc5Q1BveVNIVWY1Nm96SkhNRGo?oc=5",
         "source": "yespress.io",
-        "published": "2027-01-01T14:54:03+00:00"
+        "published": "2027-01-02T00:14:04+00:00"
       },
       {
-        "title": "Housing market outlook: Why 2027 will look a lot like 2026",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm8wM2N2OVh2VmtlWEhFTjF0N3p0U3U2ZUxDTDZzdy1kcGQ4TFNmc3BCVE5WRndST1ZpVFlkYnBtd2oybEpHaUk0M05SVmdFR2tCemMxa2lnUmo2cDVZTDNLNDIwd0VrX2VDeTMzLURXSXppbDI0Wndfa1RkVUZWckpBcHF3WDdUNHhLSEVVM0JxU3hiTmRQbGhBOV9fOXktdW9KcTdnYVRMWTBjTHhTczVFcFA?oc=5",
-        "source": "Yahoo Finance",
-        "published": "2027-01-01T13:00:00+00:00"
-      },
-      {
-        "title": "Dominion Capital - Private capital and financing",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vNlR2SDNNd3dHM1ZTNENnd1I1Q2FGOHBHU0pmOFVOZ09PWFJtTHQtY2otU1YzSUR6SkpGSWMtNlpDZE00dzFSSWlUV0g?oc=5",
+        "title": "Today REAL ESTATE - New England Residential Brokerage",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1idTlwRU83NnpZcGxjSTdXdkxXUTFuQXhfZ2ZtMzlobW9rU09HLWgyMjBfcV9PZzNvRTVWbGxYV21ldm40Ylgzd0RPcHV3QQ?oc=5",
         "source": "yespress.io",
-        "published": "2027-01-01T12:52:42+00:00"
+        "published": "2027-01-02T00:13:26+00:00"
       },
       {
-        "title": "A $135 Million Bel-Air Estate From the Developer Behind the ‘Succession’ House",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdXZ2dXBkanJEZ3BQb1FrVFF2MDEyVlNCOGNiOXFPdG1hS1VKbkFBSll4eW5tNUVXOEk3RTdiMFM4M2NkRjdKaHFSb2xlQnFkMERoWmdYTWNzMWQ2WW1UOUY0dGRhaWt3MnBGcUJGX01ac3diNy1xSXJUVzdLR1R1Ny1vQUphRF9OUE82SUY5eVc2eXBrNjBORUtyYnAyR3lZTnBMdmVFUWNlazVNaS16RTJsTzJJOVIwOGw0bjZ5QUzSAcYBQVVfeXFMTmp6UnpNSXlQdTMtT1VtMWtDb0Y0VDFJRHgwQUhjY1ZMRDJOcEYwVmZ2MmRGNU50cWYyeDNjYXY2aHBvTmM4U2tVbkh1S2dIekNMdERPVjRadjNRQ2lVbjctWDFpODNBSjJodnhMZUFrTmsxNlVybUpXRmU5cVV6TmQ2alU2Y1NLeFFTeW8tSGdrd1dhQ0RRbVlaSGVYWEVLRy1SdXFmWVNOUEhhV1FmOFp0YkMzWURTNGxBcFZuUWhSa2VKck1B?oc=5",
-        "source": "Mansion Global",
-        "published": "2027-01-01T12:15:00+00:00"
+        "title": "South Boston Waterfront, Boston, MA",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0J0YWp3R3pqSFM4NjIzT1Ixc3RINS1RYzdsRFhrdGZSN0JOVmp1enpkR0FlZ2l0d1BKZVNfR1o5bjdTaDhKbnhqb3lad0xpNDA1X2V1bWRzUTAtZF9hU3VJM1Q0RmUtb0lEVGtKODRpQy1Ob2FINzEwY1p0M3JsQjJQaktaNm1ORVVpaHZsSHdfcmgtRzBCOTVJbw?oc=5",
+        "source": "U.S. News Real Estate",
+        "published": "2027-01-01T19:28:22+00:00"
       },
       {
-        "title": "Holland & Knight Adds Real Estate Finance Partner John Lerner In Boston",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVN0dEowUm93Sm5QTjRFdkJDdUlMUW5EcHN6YnVSS0hqN1dSRC1DZVh4UEpFbjFmR1Z2TG9fVWZzZHNGVXlZcGN1SmoxaWVFRUwyVjE4YmhDYmRVNFYxc1d6b2ttSFZFWFFXdElRMG5yLU03ejdUSzlWNjlBZUZZaGlIUzVUNktzd3hHTlJTcGhoN0k?oc=5",
-        "source": "Pulse 2.0",
-        "published": "2027-01-01T12:14:19+00:00"
+        "title": "Jamaica Plain, Boston, MA",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGZIbnJlay0xeUZWaEtwYlh6YTBtd0hNdF9GbDlpamlVd3JTWmoxN3lpU1dqNDAwLVdCQ2RpMTJ6bG5fWnpjbjYwdEFOdTQtRlNKc1h0MG9GMlpxUUtQVXNXOHJ1YzRpMHN3YmpJUGc3WDR2VjBZa0l2bzA4ZktfaVRvLXZVY0s3Zm1UcDhR?oc=5",
+        "source": "U.S. News Real Estate",
+        "published": "2027-01-01T19:19:06+00:00"
+      },
+      {
+        "title": "Allston, Boston, MA",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFhqQV9LUjhfcVhCWjRKdjlpaG1NWGxvaHFMTXdvNUtDQ09aaldORDVrT1piNFk2NXk0cm4xZ3FTQTRSYzBycjV3NnNLbHdDa2VUb1dRaXVOZ3FUcERZUGtJa0twOXRzeWdsWTNxNUR3NEZyOVV0eEtQX1ludkU5Qzl4a0V0QQ?oc=5",
+        "source": "U.S. News Real Estate",
+        "published": "2027-01-01T19:19:03+00:00"
+      },
+      {
+        "title": "Mission Hill, Boston, MA",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0IyVnBoRzlqc1BoUl9Tcnp3RjNfOTNWRW5tam00cWxxLWlJaEZZSWhOejFaNmRMcmJyaEJUeWxOQkdaUzc5OFlBbHhQUVhvekt0dWI0RGFoN1JfVWJvajNnbngxWGNWQ2tLaUJxQkRXSUc0T0g3NGg1N2g5WTFNZHQxbGVUekFoWUhPRw?oc=5",
+        "source": "U.S. News Real Estate",
+        "published": "2027-01-01T19:16:20+00:00"
       }
     ],
     "Boston": [
       {
-        "title": "Public Skate: Bruins vs. Blackhawks",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFVzMjNjZXJ5empzN21TMEIwSl80ZVBzWWttT0Q4QUNlbnRKVVZUVkNFTmV3ZjQ2S2t4T0ttQWtXMVl6X3ctNHdibXNORXg4bmJFeTVOcjd6SGQwSWhfbFp3RkVYbHhvRVF4aGR0VEJnWHpPSXJZeE5aNnFqZzdaS0JzVmtTZmRMbHJPenhuVQ?oc=5",
-        "source": "Yahoo Sports",
-        "published": "2027-01-01T18:06:19+00:00"
+        "title": "Iran retaliates after strikes by US and Israel; Trump says attacks will continue",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWN0dHl3Mm4tYVZKMDdiVkRoWURlanFxMVBXanBkZXR1dGZDS1ExMUlzSEJ5UWY3Z0NienlIUWZkd1NzZ0NmVnd2THVXVzBlYU90NldGZk1wb2k2UnZwX2tqemRKbGN6SVVESUxHVnZsM3Znd211OW9abkktZm40WEdkOVNpSE5YcXZmT3hUdkNhVV9uVDhndXoyNG1zbVdUN3ZkdnRSdjI?oc=5",
+        "source": "The Boston Globe",
+        "published": "2027-01-02T16:18:45+00:00"
       },
       {
-        "title": "Browns rookie Denzel Boston dodges another potential injury hurdle",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVJOdEg0QXlvakswejJZbDBzblJCNEpvNjhUM0pxaEdjcVVBM2NiWm55LVRORDBhU1VDLWxpSEM5cThVdy1CRlhscVN6TXlNdzdEcWdndGVaM0Y0TUxJZHh0X3JpZzVaMmZEZzlxSkYwU1FScG1INWFpLVp3MHMyTDE4R0J0Uk81WkwxZUM5ckU?oc=5",
+        "title": "Tia Chan highlights from San Jose's win over the Boston Fleet",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnFZcU5nOHliMHVFWmRxT0hWN0lWYWJJNjM0NGViSWtwVi1OME9Hckp6aWtEcnJIZXVXQXZ5cE00LVU0QWxIeUpFRGdBbWRRT29EXzA3SUwyM2lRci1PQ2p6S3pqanFRNjVwNUZDYTNvME1uTkk1dVVCMmtYVzN1Z0ZqMmtVaU9ENTFSNA?oc=5",
         "source": "Yahoo Sports",
-        "published": "2027-01-01T17:47:39+00:00"
+        "published": "2027-01-02T16:14:09+00:00"
       },
       {
-        "title": "NBA enters 2027 with Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGZTa2kwRTRkSGNqbVNoMXJ5VmR6RjBmRXBURDh3MUM5UDYzS2RfTFpLeXhzb253ajF6NlJ6Ymc1Y1Zja0xpY19TUWUya29PMmpoSEtYQ3dTaU9tQTNLUUtSXzlvUExjUWtBNEFrSnNNZ1BfMjVOMVc4aG1MdFRqSm1rS29YamhQcGJSNtIBoAFBVV95cUxONmNIa3ZBNXlWRFpJeDVtWXJWRE4xdExTTUY4bFBsZW1Zb1BUSExDTGRZc2tIVnN0Z1R1dHpJN0JmemtydnAyMXFZQ0ZibEFiRnBlWGFtV1VnaTY2bThYbGJiMERzWVVWSFFmYVp1dnhXRUpUdTZmbXBFR3BMQk5Welk2a2VoWkMzOERCQ2R4T2hYMm8yaFY4RzhtTDhIbDRy?oc=5",
+        "title": "Boston police searching for missing 21-year-old man from Wayland",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjJzbFNCcWlPZ1J6Yk9SaGNQcE92WUZpYWNpSDluZDQ4b09hNmV3RnZrY2J5ZUtycGtaZjJOOHYxVDdHRmtJamE4dFg3UnJvMkkybGJBNVhmc1RVcXIta01TMDl3SEtlaG1rLVZrLWRsRzJXRE9OekFUVzFTRDdlNTE1RnY4VHktSmIwYXZHNGdhcVBabWlmN21KXzlRNTRLdWNYS3JEbGI4MkQtd1JlZlhqWVdJcHBDVENnSktvUHDSAdQBQVVfeXFMUEhqMjBZaWlBMkNCbGd2M3JpdlptMXVvSXdiWUNTcGVfeTFwZV93M2puaGRhc1g0M0dwZ2hXdHo3OWNwQjZ2T0RzU0pDT2JvX3hhNkgtZWNjNlVOTFZtdWFUZVpNRExuRHNKU1h1OWROUXdTTjV6MUFuUTdJbUpwTXhsYXVQSjlIQWtGczZ3NnM0TjNvaEVMVjQ0NVo4ZGMxTnAxcU4wOHBuZTNCRmczTW9HNHZLUDdtblJaUUZrQkRHbEdrUlBwd0NXZGdHT2x4ekg4M1o?oc=5",
         "source": "Boston 25 News",
-        "published": "2027-01-01T17:47:09+00:00"
+        "published": "2027-01-02T15:59:38+00:00"
       },
       {
-        "title": "Denzel Boston Seen Practicing Friday After Being Limited Thursday - NFL News | Fantasy Football",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW1NUDVwYmdnZ1BWVW5wZU9sMFBkUjhTNkEtYk1VM2p6QkVQdS01eHBhd1ZyemZVWFBBQmpGWFgwVHNZTFJlakZhQVNfM2RWcXQ4MFhicFhfTmUzODBPYWZzcnJ2QzE1UUQzbkpjcGJ3QlpSYlFKb1AwMmxDSHNGa2ZCdHpLaWRxRnpwVzhPZGduYmZGNXp4Q2tiV3pJdHRPUlQ5b1hYUS1Jb3Yxb1NaRTRUQmJLaklIWGxBdDl6VQ?oc=5",
-        "source": "RotoBaller",
-        "published": "2027-01-01T17:44:00+00:00"
+        "title": "Miami QB Darian Mensah leaving Hurricanes and will enter the NFL draft, AP source says",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVZ6bGlqR3lmaEtxZ0M5dUJBSnc1dTk5aVVDZTh3YzZWT1VnR1dEeGUycDg2NGUyakdLcmFpcHl3allFdE5kUlhjclVBU0Q3bExSTWYtMVNPbVdCZzJRc0p0Z1dfVHFEVTRMQXJHVTlwbEJ4QXhVNUdJWk40NUw0a3IxSV9WZ9IBmgFBVV95cUxQeUhnS0hHOWNQeFdSdmNoSVhkbElDT21wbFFaQkN1RkZyeVRtdlhpb29OM0lvSExJYXVzakE5MEJQNWVHVzhxNVlRTVdHLVQtODN4WEk0czNNZkpnM2d1NnJIT1RQZF8waFU2cE0wbFBjeWpsM2t0OTdOdEp1SVpFVW5rRXZJcl9SZHVRcGFlX2lBVjA4MEJkT3B3?oc=5",
+        "source": "Boston 25 News",
+        "published": "2027-01-02T15:45:27+00:00"
       },
       {
-        "title": "Next Weather: WBZ Mid-day Update for Jan. 1",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUZ3cTVwSUJzV3dPRlBPTmRiZzkzUU5Fa0hCZGp5Y2pBNHBBNHR3RHR2S1FRcVFPNXBnZ0U5cWhjTUxJT3NTV0pERm9CaUhaeEl1YzF4S3RJWVBDZUhUUjk2YUNZSHEwYUpvdlhwZWluMlhZNUo2QUhTVXp6UDJ3eDJrUDdMUQ?oc=5",
-        "source": "CBS News",
-        "published": "2027-01-01T17:27:00+00:00"
+        "title": "Boston College Men's Basketball vs. UNC: Game Central With Live Updates, Injuries, How to Watch",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDRka0ZpZWtKZWt3TW04RzFfNm4yQmZPajZsaVFORWlxbVNJOEQ5eGFxODhGMFI5MjVXZFNTb1poYnVpLWpzbU5OaXIwTmRJWWhucHMzMmNLaU0yTGJEZzlqRHRETTF3UUg2bXlsYklaNXRGdTdvLWNWQ0V0eF9iQkJaOFFtVzZyb0d4RlpMNEdNbWVkTXdLTThRaXRlYUVOWW9vQkREOEVkT1lrTHZ3TE9PVHZmejNRSlFfQ1ZuRUd4SkhoaDl0ZHYxQXU?oc=5",
+        "source": "Sports Illustrated",
+        "published": "2027-01-02T15:30:51+00:00"
       },
       {
-        "title": "Boston Globe’s Edelman named senior assistant ME",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1hPQVl2RGE1NDIzazVwREt6ZERJandIMXV5bmxCdWxuZFM5eFhWcmJyUHgzMG85WE1NS29SSEt2UGZZcFJQb25GdXpvWHIyaFNJSlhidXZsbnNYTHY5d2o0WnYzRmR4RVhXSEdXRXdyUzdwV0N5eFFXY2FqMWJrQkpheFJZWG1nX3JubkhaTU1DTzFTVi04UGNQbk55bDdOb0hN?oc=5",
-        "source": "Talking Biz News",
-        "published": "2027-01-01T17:24:05+00:00"
+        "title": "UNC-Boston College Preview: Tar Heels Take on First ACC Road Test",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjJOQS0xSENQWlo0eGpwd205NkowSW1DWkpPYUNvOXBzUFB1OG1ldmpkTXhFdmhYaG9oQnpQTjNEdlZFUU1LZUI5T00xZUhabnctckI2dVNWTXRKX000SEgzd2tvX2JqUXVRREUzRzVkaTd0TjFtYzdVS3pObHB3QzlTWEpETUN4QU9KUkdCcWZNSmR5bGh1TlFBRms3bUphaXAtUkRia3ZtTWJaVnVlRkVkR2VQRGNMcnQzLURn?oc=5",
+        "source": "On3",
+        "published": "2027-01-02T15:22:24+00:00"
       }
     ],
     "Around Town": [
       {
+        "title": "Marcello Moretti Obituary (1930-2026) | Winthrop, MA",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmMxRFc1YTdFblZuUW1Wbkt1MTUzUkNHVGRlQUlTSnctdkJQbk8yQjJFRWxTYzNsS19kbzRMVGpZSFk2RDhXNms3Y3dFQ0VfdzhiVVR1cGhzeG85Q1FDTzc0b3R5dzdvODM1VTNUOXZSZVRGNGVfaS1Ea3cySV9Sanln?oc=5",
+        "source": "Echovita",
+        "published": "2027-01-01T18:19:30+00:00"
+      },
+      {
         "title": "Maura Healey | Governor, Partner, Massachusetts, & Facts",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pSWJzWWFnQWZOcFAtMjJmdUY3UFFENDFpOTZzOUpZLVJCZnExel9IdDBOZDJfUmltcER5YVEtRU9xTFF2aGVreW0xVTU4SkhWa1RPNERRX2JhUjVJbWc?oc=5",
         "source": "Britannica",
-        "published": "2027-01-01T07:48:18+00:00"
+        "published": "2027-01-01T08:00:00+00:00"
       },
       {
         "title": "Massachusetts Girls' Lacrosse Ratings 2027",
@@ -105,20 +111,118 @@
         "published": "2027-01-01T00:52:24+00:00"
       },
       {
-        "title": "Boston's 50th First Night Celebration Is Underway",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnI0VGlrUHZoSHFXaW9MN0g1eDhJM2plMU5ZMVJkbzZsVVdsR1F6WHJqbGJNcTcyXzdodEJGSFJObEpFUzBnM0lKZlZVdWZnNXh1ek9CMTFyT19PNkpuMkUyYlJaV0h4dGJyamZqWXFPYUNCYmNBZVFVdXRQRmNrZUhLNjhQRlNDVlhoeWJUQ3Y1S3lFV2VGdkN1QzNvQURneUZDOHBmVDN5VDlhZ0UyY1JxcElUN0J5WXc?oc=5",
+        "title": "Chest pain call near Burns Avenue, Springfield MA",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOay1wY1VBQ3NadHRYVUFGMzN0NEFrV1d2ZHBjU2pWZkhZWlJ5LVZNbGtqNTI3d1BCdWZRUXNVd0dTaVpoV1Bzc3FhajRSdy0zMjJwUV9WWEwxeWJQYVdMQ0dhWHNLbmJlRENoZ1dDNGZVMVE3OURiYTh3REN0ZExmZEVqbVhHNzE0dGw0NlRIc1NHZ1F4TXlfN3FNdl9uLWphVGhGcHRVQzI?oc=5",
         "source": "NewsBreak: Local News & Alerts",
-        "published": "2026-12-31T20:26:59+00:00"
-      },
-      {
-        "title": "Massachusetts storm surge: ‘Tiny penguins’ blown off course",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3FXN3ZMR2ppVkdGUFYwd1gwWnZNMDZ4bTRIdXdzY3RzNEN3c2ZoaV8wdG93eWhSRjlnU1JpQmJPTjhfaWtOZ0FLLTJyTUZ1QXB3Tm5wSVhyZ1BhbFZsck11RU1yNl93OVF3YzVwWDI1UkN0QTE2VTV6SXhXRkpiZW1lLXdodjlNZENEN1hNVkpDWjFXNlpXZ3Y0SVFwZw?oc=5",
-        "source": "Boston Herald",
-        "published": "2026-12-31T19:43:13+00:00"
+        "published": "2027-01-01T00:14:12+00:00"
       }
     ]
   },
   "pool": [
+    {
+      "title": "Iran retaliates after strikes by US and Israel; Trump says attacks will continue",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdWN0dHl3Mm4tYVZKMDdiVkRoWURlanFxMVBXanBkZXR1dGZDS1ExMUlzSEJ5UWY3Z0NienlIUWZkd1NzZ0NmVnd2THVXVzBlYU90NldGZk1wb2k2UnZwX2tqemRKbGN6SVVESUxHVnZsM3Znd211OW9abkktZm40WEdkOVNpSE5YcXZmT3hUdkNhVV9uVDhndXoyNG1zbVdUN3ZkdnRSdjI?oc=5",
+      "source": "The Boston Globe",
+      "published": "2027-01-02T16:18:45+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Tia Chan highlights from San Jose's win over the Boston Fleet",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnFZcU5nOHliMHVFWmRxT0hWN0lWYWJJNjM0NGViSWtwVi1OME9Hckp6aWtEcnJIZXVXQXZ5cE00LVU0QWxIeUpFRGdBbWRRT29EXzA3SUwyM2lRci1PQ2p6S3pqanFRNjVwNUZDYTNvME1uTkk1dVVCMmtYVzN1Z0ZqMmtVaU9ENTFSNA?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2027-01-02T16:14:09+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Boston police searching for missing 21-year-old man from Wayland",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjJzbFNCcWlPZ1J6Yk9SaGNQcE92WUZpYWNpSDluZDQ4b09hNmV3RnZrY2J5ZUtycGtaZjJOOHYxVDdHRmtJamE4dFg3UnJvMkkybGJBNVhmc1RVcXIta01TMDl3SEtlaG1rLVZrLWRsRzJXRE9OekFUVzFTRDdlNTE1RnY4VHktSmIwYXZHNGdhcVBabWlmN21KXzlRNTRLdWNYS3JEbGI4MkQtd1JlZlhqWVdJcHBDVENnSktvUHDSAdQBQVVfeXFMUEhqMjBZaWlBMkNCbGd2M3JpdlptMXVvSXdiWUNTcGVfeTFwZV93M2puaGRhc1g0M0dwZ2hXdHo3OWNwQjZ2T0RzU0pDT2JvX3hhNkgtZWNjNlVOTFZtdWFUZVpNRExuRHNKU1h1OWROUXdTTjV6MUFuUTdJbUpwTXhsYXVQSjlIQWtGczZ3NnM0TjNvaEVMVjQ0NVo4ZGMxTnAxcU4wOHBuZTNCRmczTW9HNHZLUDdtblJaUUZrQkRHbEdrUlBwd0NXZGdHT2x4ekg4M1o?oc=5",
+      "source": "Boston 25 News",
+      "published": "2027-01-02T15:59:38+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Miami QB Darian Mensah leaving Hurricanes and will enter the NFL draft, AP source says",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVZ6bGlqR3lmaEtxZ0M5dUJBSnc1dTk5aVVDZTh3YzZWT1VnR1dEeGUycDg2NGUyakdLcmFpcHl3allFdE5kUlhjclVBU0Q3bExSTWYtMVNPbVdCZzJRc0p0Z1dfVHFEVTRMQXJHVTlwbEJ4QXhVNUdJWk40NUw0a3IxSV9WZ9IBmgFBVV95cUxQeUhnS0hHOWNQeFdSdmNoSVhkbElDT21wbFFaQkN1RkZyeVRtdlhpb29OM0lvSExJYXVzakE5MEJQNWVHVzhxNVlRTVdHLVQtODN4WEk0czNNZkpnM2d1NnJIT1RQZF8waFU2cE0wbFBjeWpsM2t0OTdOdEp1SVpFVW5rRXZJcl9SZHVRcGFlX2lBVjA4MEJkT3B3?oc=5",
+      "source": "Boston 25 News",
+      "published": "2027-01-02T15:45:27+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Boston College Men's Basketball vs. UNC: Game Central With Live Updates, Injuries, How to Watch",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDRka0ZpZWtKZWt3TW04RzFfNm4yQmZPajZsaVFORWlxbVNJOEQ5eGFxODhGMFI5MjVXZFNTb1poYnVpLWpzbU5OaXIwTmRJWWhucHMzMmNLaU0yTGJEZzlqRHRETTF3UUg2bXlsYklaNXRGdTdvLWNWQ0V0eF9iQkJaOFFtVzZyb0d4RlpMNEdNbWVkTXdLTThRaXRlYUVOWW9vQkREOEVkT1lrTHZ3TE9PVHZmejNRSlFfQ1ZuRUd4SkhoaDl0ZHYxQXU?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2027-01-02T15:30:51+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "UNC-Boston College Preview: Tar Heels Take on First ACC Road Test",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjJOQS0xSENQWlo0eGpwd205NkowSW1DWkpPYUNvOXBzUFB1OG1ldmpkTXhFdmhYaG9oQnpQTjNEdlZFUU1LZUI5T00xZUhabnctckI2dVNWTXRKX000SEgzd2tvX2JqUXVRREUzRzVkaTd0TjFtYzdVS3pObHB3QzlTWEpETUN4QU9KUkdCcWZNSmR5bGh1TlFBRms3bUphaXAtUkRia3ZtTWJaVnVlRkVkR2VQRGNMcnQzLURn?oc=5",
+      "source": "On3",
+      "published": "2027-01-02T15:22:24+00:00",
+      "category": "Boston",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Coco, Early & Associates - Two-state real estate brokerage",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85bWpmQWR6M1h1ZXFaSG1KcE1UdFpBRTZKa3hKZEdORVNjVUdabG5IMjBWeU9oSExRRm85YXhBbzd5anpXTkc5Q1BveVNIVWY1Nm96SkhNRGo?oc=5",
+      "source": "yespress.io",
+      "published": "2027-01-02T00:14:04+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Today REAL ESTATE - New England Residential Brokerage",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1idTlwRU83NnpZcGxjSTdXdkxXUTFuQXhfZ2ZtMzlobW9rU09HLWgyMjBfcV9PZzNvRTVWbGxYV21ldm40Ylgzd0RPcHV3QQ?oc=5",
+      "source": "yespress.io",
+      "published": "2027-01-02T00:13:26+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "South Boston Waterfront, Boston, MA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0J0YWp3R3pqSFM4NjIzT1Ixc3RINS1RYzdsRFhrdGZSN0JOVmp1enpkR0FlZ2l0d1BKZVNfR1o5bjdTaDhKbnhqb3lad0xpNDA1X2V1bWRzUTAtZF9hU3VJM1Q0RmUtb0lEVGtKODRpQy1Ob2FINzEwY1p0M3JsQjJQaktaNm1ORVVpaHZsSHdfcmgtRzBCOTVJbw?oc=5",
+      "source": "U.S. News Real Estate",
+      "published": "2027-01-01T19:28:22+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Jamaica Plain, Boston, MA",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGZIbnJlay0xeUZWaEtwYlh6YTBtd0hNdF9GbDlpamlVd3JTWmoxN3lpU1dqNDAwLVdCQ2RpMTJ6bG5fWnpjbjYwdEFOdTQtRlNKc1h0MG9GMlpxUUtQVXNXOHJ1YzRpMHN3YmpJUGc3WDR2VjBZa0l2bzA4ZktfaVRvLXZVY0s3Zm1UcDhR?oc=5",
+      "source": "U.S. News Real Estate",
+      "published": "2027-01-01T19:19:06+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Allston, Boston, MA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFhqQV9LUjhfcVhCWjRKdjlpaG1NWGxvaHFMTXdvNUtDQ09aaldORDVrT1piNFk2NXk0cm4xZ3FTQTRSYzBycjV3NnNLbHdDa2VUb1dRaXVOZ3FUcERZUGtJa0twOXRzeWdsWTNxNUR3NEZyOVV0eEtQX1ludkU5Qzl4a0V0QQ?oc=5",
+      "source": "U.S. News Real Estate",
+      "published": "2027-01-01T19:19:03+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Mission Hill, Boston, MA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0IyVnBoRzlqc1BoUl9Tcnp3RjNfOTNWRW5tam00cWxxLWlJaEZZSWhOejFaNmRMcmJyaEJUeWxOQkdaUzc5OFlBbHhQUVhvekt0dWI0RGFoN1JfVWJvajNnbngxWGNWQ2tLaUJxQkRXSUc0T0g3NGg1N2g5WTFNZHQxbGVUekFoWUhPRw?oc=5",
+      "source": "U.S. News Real Estate",
+      "published": "2027-01-01T19:16:20+00:00",
+      "category": "Real Estate",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
+    {
+      "title": "Marcello Moretti Obituary (1930-2026) | Winthrop, MA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmMxRFc1YTdFblZuUW1Wbkt1MTUzUkNHVGRlQUlTSnctdkJQbk8yQjJFRWxTYzNsS19kbzRMVGpZSFk2RDhXNms3Y3dFQ0VfdzhiVVR1cGhzeG85Q1FDTzc0b3R5dzdvODM1VTNUOXZSZVRGNGVfaS1Ea3cySV9Sanln?oc=5",
+      "source": "Echovita",
+      "published": "2027-01-01T18:19:30+00:00",
+      "category": "Around Town",
+      "first_seen": "2027-01-02T16:53:55+00:00"
+    },
     {
       "title": "Public Skate: Bruins vs. Blackhawks",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFVzMjNjZXJ5empzN21TMEIwSl80ZVBzWWttT0Q4QUNlbnRKVVZUVkNFTmV3ZjQ2S2t4T0ttQWtXMVl6X3ctNHdibXNORXg4bmJFeTVOcjd6SGQwSWhfbFp3RkVYbHhvRVF4aGR0VEJnWHpPSXJZeE5aNnFqZzdaS0JzVmtTZmRMbHJPenhuVQ?oc=5",
@@ -238,6 +342,14 @@
       "published": "2027-01-01T00:52:24+00:00",
       "category": "Around Town",
       "first_seen": "2027-01-01T18:10:48+00:00"
+    },
+    {
+      "title": "Chest pain call near Burns Avenue, Springfield MA",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOay1wY1VBQ3NadHRYVUFGMzN0NEFrV1d2ZHBjU2pWZkhZWlJ5LVZNbGtqNTI3d1BCdWZRUXNVd0dTaVpoV1Bzc3FhajRSdy0zMjJwUV9WWEwxeWJQYVdMQ0dhWHNLbmJlRENoZ1dDNGZVMVE3OURiYTh3REN0ZExmZEVqbVhHNzE0dGw0NlRIc1NHZ1F4TXlfN3FNdl9uLWphVGhGcHRVQzI?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2027-01-01T00:14:12+00:00",
+      "category": "Around Town",
+      "first_seen": "2027-01-02T16:53:55+00:00"
     },
     {
       "title": "Boston's 50th First Night Celebration Is Underway",
